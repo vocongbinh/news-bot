@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-28T13:20:22+07:00",
+  "updatedAt": "2026-11-28T20:47:38+07:00",
   "items": {
     "rss:simonwillison:d3b185d971abc0ea": {
       "url": "https://simonwillison.net/2026/Sep/29/openai-devday-2026-live-blog/",
@@ -3536,6 +3536,13 @@
       "title": "AI-Driven Full Stack Intern",
       "source": "Hitachi Digital Services",
       "seenAt": "2026-11-28T03:54:56+07:00",
+      "status": "skipped"
+    },
+    "linkedin:4479793527": {
+      "url": "https://vn.linkedin.com/jobs/view/devops-engineer-at-motorola-solutions-4479793527",
+      "title": "DevOps Engineer",
+      "source": "Motorola Solutions",
+      "seenAt": "2026-11-28T20:47:38+07:00",
       "status": "skipped"
     }
   }
