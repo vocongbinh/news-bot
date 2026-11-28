@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-28T20:47:38+07:00",
+  "updatedAt": "2026-11-29T02:44:55+07:00",
   "items": {
     "rss:simonwillison:d3b185d971abc0ea": {
       "url": "https://simonwillison.net/2026/Sep/29/openai-devday-2026-live-blog/",
@@ -3543,6 +3543,13 @@
       "title": "DevOps Engineer",
       "source": "Motorola Solutions",
       "seenAt": "2026-11-28T20:47:38+07:00",
+      "status": "skipped"
+    },
+    "linkedin:4479632638": {
+      "url": "https://vn.linkedin.com/jobs/view/senior-cloud-devops-engineer-good-english-at-hitachi-digital-services-4479632638",
+      "title": "Senior Cloud DevOps Engineer (Good English)",
+      "source": "Hitachi Digital Services",
+      "seenAt": "2026-11-29T02:44:55+07:00",
       "status": "skipped"
     }
   }
