@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-29T02:44:55+07:00",
+  "updatedAt": "2026-11-29T12:40:02+07:00",
   "items": {
     "rss:simonwillison:d3b185d971abc0ea": {
       "url": "https://simonwillison.net/2026/Sep/29/openai-devday-2026-live-blog/",
@@ -3551,6 +3551,14 @@
       "source": "Hitachi Digital Services",
       "seenAt": "2026-11-29T02:44:55+07:00",
       "status": "skipped"
+    },
+    "linkedin:4416403759": {
+      "url": "https://vn.linkedin.com/jobs/view/test-developer-at-motorola-solutions-4416403759",
+      "title": "Test Developer",
+      "source": "Motorola Solutions",
+      "seenAt": "2026-11-29T12:40:02+07:00",
+      "digestAt": "2026-11-29T12:40:02+07:00",
+      "status": "sent"
     }
   }
 }
