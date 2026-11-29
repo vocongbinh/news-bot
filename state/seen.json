@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-29T12:40:02+07:00",
+  "updatedAt": "2026-11-29T20:54:30+07:00",
   "items": {
     "rss:simonwillison:d3b185d971abc0ea": {
       "url": "https://simonwillison.net/2026/Sep/29/openai-devday-2026-live-blog/",
@@ -3559,6 +3559,13 @@
       "seenAt": "2026-11-29T12:40:02+07:00",
       "digestAt": "2026-11-29T12:40:02+07:00",
       "status": "sent"
+    },
+    "linkedin:4479631714": {
+      "url": "https://vn.linkedin.com/jobs/view/technical-leader-hcm-dn-at-hitachi-digital-services-4479631714",
+      "title": "Technical Leader (HCM, DN)",
+      "source": "Hitachi Digital Services",
+      "seenAt": "2026-11-29T20:54:30+07:00",
+      "status": "skipped"
     }
   }
 }
