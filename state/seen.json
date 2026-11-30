@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-30T13:13:46+07:00",
+  "updatedAt": "2026-11-30T23:27:35+07:00",
   "items": {
     "rss:simonwillison:d3b185d971abc0ea": {
       "url": "https://simonwillison.net/2026/Sep/29/openai-devday-2026-live-blog/",
@@ -3631,6 +3631,27 @@
       "seenAt": "2026-11-30T13:13:46+07:00",
       "digestAt": "2026-11-30T13:13:46+07:00",
       "status": "sent"
+    },
+    "greenhouse:axon:8219388003": {
+      "url": "https://job-boards.greenhouse.io/axon/jobs/8219388003",
+      "title": "Strategic Account Executive, Defence - Nordics & Baltics",
+      "source": "Axon",
+      "seenAt": "2026-11-30T23:27:35+07:00",
+      "status": "skipped"
+    },
+    "greenhouse:opswat:4627509005": {
+      "url": "https://www.opswat.com/jobs/4627509005?gh_jid=4627509005",
+      "title": "Product SEO-AEO Specialist",
+      "source": "OPSWAT",
+      "seenAt": "2026-11-30T23:27:35+07:00",
+      "status": "skipped"
+    },
+    "smartrecruiters:BoschGroup:744000164232519": {
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164232519",
+      "title": "[SO] Supply Chain Intern (Japanese + English)",
+      "source": "Bosch",
+      "seenAt": "2026-11-30T23:27:35+07:00",
+      "status": "skipped"
     }
   }
 }
