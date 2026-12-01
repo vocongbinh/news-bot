@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-30T23:27:35+07:00",
+  "updatedAt": "2026-12-01T08:31:07+07:00",
   "items": {
     "rss:simonwillison:d3b185d971abc0ea": {
       "url": "https://simonwillison.net/2026/Sep/29/openai-devday-2026-live-blog/",
@@ -3651,6 +3651,20 @@
       "title": "[SO] Supply Chain Intern (Japanese + English)",
       "source": "Bosch",
       "seenAt": "2026-11-30T23:27:35+07:00",
+      "status": "skipped"
+    },
+    "smartrecruiters:BoschGroup:744000164439706": {
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164439706",
+      "title": "Digital Customer Service Center Specialist, Mobility Aftermarket Division (Japanese Speaking)",
+      "source": "Bosch",
+      "seenAt": "2026-12-01T08:31:07+07:00",
+      "status": "skipped"
+    },
+    "linkedin:4495926894": {
+      "url": "https://vn.linkedin.com/jobs/view/ai-security-engineer-at-trusting-social-career-page-4495926894",
+      "title": "AI Security Engineer",
+      "source": "Trusting Social Career Page",
+      "seenAt": "2026-12-01T08:31:07+07:00",
       "status": "skipped"
     }
   }
