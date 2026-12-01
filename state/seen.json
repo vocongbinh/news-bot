@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-01T08:31:07+07:00",
+  "updatedAt": "2026-12-01T21:19:28+07:00",
   "items": {
     "rss:simonwillison:d3b185d971abc0ea": {
       "url": "https://simonwillison.net/2026/Sep/29/openai-devday-2026-live-blog/",
@@ -3666,6 +3666,99 @@
       "source": "Trusting Social Career Page",
       "seenAt": "2026-12-01T08:31:07+07:00",
       "status": "skipped"
+    },
+    "ashby:airwallex:1836997b-490c-4d0d-9fe8-3818bacc9175": {
+      "url": "https://jobs.ashbyhq.com/airwallex/1836997b-490c-4d0d-9fe8-3818bacc9175",
+      "title": "Inbound Sales Representative, SME & Growth",
+      "source": "Airwallex",
+      "seenAt": "2026-12-01T21:19:24+07:00",
+      "status": "skipped"
+    },
+    "smartrecruiters:BoschGroup:744000164534590": {
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164534590",
+      "title": "[BD] Admin Intern",
+      "source": "Bosch",
+      "seenAt": "2026-12-01T21:19:24+07:00",
+      "status": "skipped"
+    },
+    "smartrecruiters:BoschGroup:744000164502939": {
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164502939",
+      "title": "[SX/EIT-MM] SAP GTS Consultant",
+      "source": "Bosch",
+      "seenAt": "2026-12-01T21:19:24+07:00",
+      "status": "skipped"
+    },
+    "smartrecruiters:BoschGroup:744000164499739": {
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164499739",
+      "title": "[QMM] QMM Admin Intern",
+      "source": "Bosch",
+      "seenAt": "2026-12-01T21:19:24+07:00",
+      "status": "skipped"
+    },
+    "smartrecruiters:BoschGroup:744000164498469": {
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164498469",
+      "title": "[QMM] Quality Assurance Admin Intern (Power BI)",
+      "source": "Bosch",
+      "seenAt": "2026-12-01T21:19:24+07:00",
+      "status": "skipped"
+    },
+    "smartrecruiters:BoschGroup:744000164494669": {
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164494669",
+      "title": "[BGSV/PJ-TE] Project Management Assistant Intern",
+      "source": "Bosch",
+      "seenAt": "2026-12-01T21:19:24+07:00",
+      "status": "skipped"
+    },
+    "smartrecruiters:BoschGroup:744000164491429": {
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164491429",
+      "title": "[SX/EIT-MM] SAP WM/EWM Consultant",
+      "source": "Bosch",
+      "seenAt": "2026-12-01T21:19:24+07:00",
+      "status": "skipped"
+    },
+    "smartrecruiters:BoschGroup:744000164487189": {
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164487189",
+      "title": "Line Engineering Specialist (HcP/MSE4.3)",
+      "source": "Bosch",
+      "seenAt": "2026-12-01T21:19:24+07:00",
+      "status": "skipped"
+    },
+    "smartrecruiters:BoschGroup:744000164466959": {
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164466959",
+      "title": "[SX/BSV-VN] Embedded Android Intern",
+      "source": "Bosch",
+      "seenAt": "2026-12-01T21:19:24+07:00",
+      "status": "skipped"
+    },
+    "smartrecruiters:BoschGroup:744000164464049": {
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164464049",
+      "title": "Hardware Internship for High Perform Computing Platform (6-month Internship)",
+      "source": "Bosch",
+      "seenAt": "2026-12-01T21:19:24+07:00",
+      "status": "skipped"
+    },
+    "smartrecruiters:BoschGroup:744000164461620": {
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164461620",
+      "title": "[SX/BSV-VN] Market Research Intern",
+      "source": "Bosch",
+      "seenAt": "2026-12-01T21:19:24+07:00",
+      "status": "skipped"
+    },
+    "linkedin:4496273941": {
+      "url": "https://vn.linkedin.com/jobs/view/ai-agents-data-analytics-engineer-at-st-engineering-management-services-vietnam-4496273941",
+      "title": "AI Agents & Data Analytics Engineer",
+      "source": "ST Engineering Management Services Vietnam",
+      "seenAt": "2026-12-01T21:19:28+07:00",
+      "digestAt": "2026-12-01T21:19:28+07:00",
+      "status": "sent"
+    },
+    "linkedin:4496285462": {
+      "url": "https://vn.linkedin.com/jobs/view/automation-ai-engineer-at-st-engineering-management-services-vietnam-4496285462",
+      "title": "Automation & AI Engineer",
+      "source": "ST Engineering Management Services Vietnam",
+      "seenAt": "2026-12-01T21:19:28+07:00",
+      "digestAt": "2026-12-01T21:19:28+07:00",
+      "status": "sent"
     }
   }
 }
