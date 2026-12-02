@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-02T06:22:20+07:00",
+  "updatedAt": "2026-12-02T17:28:05+07:00",
   "items": {
     "rss:simonwillison:d3b185d971abc0ea": {
       "url": "https://simonwillison.net/2026/Sep/29/openai-devday-2026-live-blog/",
@@ -3758,6 +3758,70 @@
       "source": "ST Engineering Management Services Vietnam",
       "seenAt": "2026-12-01T21:19:28+07:00",
       "digestAt": "2026-12-01T21:19:28+07:00",
+      "status": "sent"
+    },
+    "smartrecruiters:BoschGroup:744000164752264": {
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164752264",
+      "title": "[BD] Senior Application Packaging Engineer",
+      "source": "Bosch",
+      "seenAt": "2026-12-02T17:28:02+07:00",
+      "status": "skipped"
+    },
+    "smartrecruiters:BoschGroup:744000164739050": {
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164739050",
+      "title": "[BSV] Embedded Test Engineer Intern (Matlab/Simulink)",
+      "source": "Bosch",
+      "seenAt": "2026-12-02T17:28:02+07:00",
+      "status": "skipped"
+    },
+    "smartrecruiters:BoschGroup:744000164730319": {
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164730319",
+      "title": "[EMC] 5 Automotive Diagnostic Software Engineer",
+      "source": "Bosch",
+      "seenAt": "2026-12-02T17:28:02+07:00",
+      "status": "skipped"
+    },
+    "smartrecruiters:BoschGroup:744000164722379": {
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164722379",
+      "title": "[QMM] Admin Intern (Quality Management Team)",
+      "source": "Bosch",
+      "seenAt": "2026-12-02T17:28:02+07:00",
+      "status": "skipped"
+    },
+    "smartrecruiters:BoschGroup:744000164721839": {
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164721839",
+      "title": "[Internship] IT Operations & Low-code Developer Intern",
+      "source": "Bosch",
+      "seenAt": "2026-12-02T17:28:02+07:00",
+      "status": "skipped"
+    },
+    "smartrecruiters:BoschGroup:744000164720429": {
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164720429",
+      "title": "Sales Executive (Sales and Account Receivable) speaking Japanese (N2 or above)",
+      "source": "Bosch",
+      "seenAt": "2026-12-02T17:28:02+07:00",
+      "status": "skipped"
+    },
+    "smartrecruiters:BoschGroup:744000164719225": {
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164719225",
+      "title": "Digital Customer Service Center Specialist, Mobility Aftermarket Division",
+      "source": "Bosch",
+      "seenAt": "2026-12-02T17:28:02+07:00",
+      "status": "skipped"
+    },
+    "smartrecruiters:BoschGroup:744000164716289": {
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164716289",
+      "title": "[Bosch HcP - Internship] Problem Solving Admin Intern",
+      "source": "Bosch",
+      "seenAt": "2026-12-02T17:28:02+07:00",
+      "status": "skipped"
+    },
+    "linkedin:4497610818": {
+      "url": "https://vn.linkedin.com/jobs/view/software-engineer-at-home-credit-vietnam-4497610818",
+      "title": "Software Engineer",
+      "source": "Home Credit Vietnam",
+      "seenAt": "2026-12-02T17:28:05+07:00",
+      "digestAt": "2026-12-02T17:28:05+07:00",
       "status": "sent"
     }
   }
