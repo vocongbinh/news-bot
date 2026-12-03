@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T03:07:53+07:00",
+  "updatedAt": "2026-12-03T11:30:36+07:00",
   "items": {
     "rss:simonwillison:d3b185d971abc0ea": {
       "url": "https://simonwillison.net/2026/Sep/29/openai-devday-2026-live-blog/",
@@ -29,13 +29,6 @@
       "title": "Senior DevOps Engineer",
       "source": "Grab",
       "seenAt": "2026-10-28T24:44:55+07:00",
-      "status": "skipped"
-    },
-    "greenhouse:axon:8042296003": {
-      "url": "https://job-boards.greenhouse.io/axon/jobs/8042296003",
-      "title": "Technical Account Manager",
-      "source": "Axon",
-      "seenAt": "2026-11-03T04:33:50+07:00",
       "status": "skipped"
     },
     "workday:nab:JR122724": {
@@ -3796,6 +3789,48 @@
       "seenAt": "2026-12-03T03:07:53+07:00",
       "digestAt": "2026-12-03T03:07:53+07:00",
       "status": "sent"
+    },
+    "greenhouse:axon:8222980003": {
+      "url": "https://job-boards.greenhouse.io/axon/jobs/8222980003",
+      "title": "Account Executive, Mid City (Southeast)",
+      "source": "Axon",
+      "seenAt": "2026-12-03T11:30:36+07:00",
+      "status": "skipped"
+    },
+    "workday:nab:JR120874": {
+      "url": "https://nab.wd3.myworkdayjobs.com/en-US/nab_careers/job/Tower-A-The-Hallmark-Building-15-Tran-Bach-Dang-An-Khanh-Ward-Thu-Duc-Ho-Chi-Minh-City-VNM/Head-of-Product---Merchant-Services---HICAPS--_JR120874",
+      "title": "Head of Product ( Merchant Services & HICAPS)​",
+      "source": "NAB Innovation Centre Vietnam",
+      "seenAt": "2026-12-03T11:30:36+07:00",
+      "status": "skipped"
+    },
+    "workday:nab:JR115938": {
+      "url": "https://nab.wd3.myworkdayjobs.com/en-US/nab_careers/job/Tower-A-The-Hallmark-Building-15-Tran-Bach-Dang-An-Khanh-Ward-Thu-Duc-Ho-Chi-Minh-City-VNM/Head-of-Engineering---Customer-Enabling-Technology_JR115938",
+      "title": "Head of Engineering - Customer Enabling Technology",
+      "source": "NAB Innovation Centre Vietnam",
+      "seenAt": "2026-12-03T11:30:36+07:00",
+      "status": "skipped"
+    },
+    "workday:nab:JR121116": {
+      "url": "https://nab.wd3.myworkdayjobs.com/en-US/nab_careers/job/Capital-Place-29-Lieu-Giai-Street-Ngoc-Ha-Ward-Hanoi-VNM/Practice-Engineer---Architecture---tooling_JR121116",
+      "title": "Practice Engineer - Architecture & tooling",
+      "source": "NAB Innovation Centre Vietnam",
+      "seenAt": "2026-12-03T11:30:36+07:00",
+      "status": "skipped"
+    },
+    "workday:nab:JR111258": {
+      "url": "https://nab.wd3.myworkdayjobs.com/en-US/nab_careers/job/Capital-Place-29-Lieu-Giai-Street-Ngoc-Ha-Ward-Hanoi-VNM/Associate--Sanctions-Data-Operations_JR111258",
+      "title": "Associate, Operations",
+      "source": "NAB Innovation Centre Vietnam",
+      "seenAt": "2026-12-03T11:30:36+07:00",
+      "status": "skipped"
+    },
+    "smartrecruiters:BoschGroup:744000164942159": {
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164942159",
+      "title": "[EBS] Embedded Engineer Intern (Matlab/Simulink)",
+      "source": "Bosch",
+      "seenAt": "2026-12-03T11:30:36+07:00",
+      "status": "skipped"
     }
   }
 }
