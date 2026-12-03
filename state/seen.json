@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T21:47:40+07:00",
+  "updatedAt": "2026-12-04T06:48:16+07:00",
   "items": {
     "rss:simonwillison:d3b185d971abc0ea": {
       "url": "https://simonwillison.net/2026/Sep/29/openai-devday-2026-live-blog/",
@@ -29,13 +29,6 @@
       "title": "Senior DevOps Engineer",
       "source": "Grab",
       "seenAt": "2026-10-28T24:44:55+07:00",
-      "status": "skipped"
-    },
-    "greenhouse:axon:8043967003": {
-      "url": "https://job-boards.greenhouse.io/axon/jobs/8043967003",
-      "title": "Account Executive, UK Public Sector",
-      "source": "Axon",
-      "seenAt": "2026-11-04T02:17:00+07:00",
       "status": "skipped"
     },
     "workday:nab:JR121894-1": {
@@ -3872,6 +3865,27 @@
       "title": "Embedded Software Engineer Intern",
       "source": "Bosch",
       "seenAt": "2026-12-03T21:47:40+07:00",
+      "status": "skipped"
+    },
+    "greenhouse:axon:8043967003": {
+      "url": "https://job-boards.greenhouse.io/axon/jobs/8043967003",
+      "title": "Account Executive, UK Public Sector",
+      "source": "Axon",
+      "seenAt": "2026-12-04T06:48:16+07:00",
+      "status": "skipped"
+    },
+    "greenhouse:opswat:4760421005": {
+      "url": "https://www.opswat.com/jobs/4760421005?gh_jid=4760421005",
+      "title": "Director of Marketing - Storage Security",
+      "source": "OPSWAT",
+      "seenAt": "2026-12-04T06:48:16+07:00",
+      "status": "skipped"
+    },
+    "greenhouse:opswat:4760422005": {
+      "url": "https://www.opswat.com/jobs/4760422005?gh_jid=4760422005",
+      "title": "Senior Product Marketing Manager - Storage Security",
+      "source": "OPSWAT",
+      "seenAt": "2026-12-04T06:48:16+07:00",
       "status": "skipped"
     }
   }
