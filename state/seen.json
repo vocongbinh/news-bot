@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-04T12:40:44+07:00",
+  "updatedAt": "2026-12-04T19:58:33+07:00",
   "items": {
     "rss:simonwillison:d3b185d971abc0ea": {
       "url": "https://simonwillison.net/2026/Sep/29/openai-devday-2026-live-blog/",
@@ -29,41 +29,6 @@
       "title": "Senior DevOps Engineer",
       "source": "Grab",
       "seenAt": "2026-10-28T24:44:55+07:00",
-      "status": "skipped"
-    },
-    "workday:nab:JR121894-1": {
-      "url": "https://nab.wd3.myworkdayjobs.com/en-US/nab_careers/job/Capital-Place-29-Lieu-Giai-Street-Ngoc-Ha-Ward-Hanoi-VNM/Network-Engineer---Tech-Lounge---AV_JR121894-1",
-      "title": "Analyst, AVVC Events Engineer - Tech Lounge & AV",
-      "source": "NAB Innovation Centre Vietnam",
-      "seenAt": "2026-11-04T19:42:53+07:00",
-      "status": "skipped"
-    },
-    "bamboohr:leapxpert:210": {
-      "url": "https://leapxpert.bamboohr.com/careers/210",
-      "title": "Senior QA Engineer",
-      "source": "LeapXpert",
-      "seenAt": "2026-11-04T19:42:53+07:00",
-      "status": "skipped"
-    },
-    "smartrecruiters:Grab:744000159578119": {
-      "url": "https://jobs.smartrecruiters.com/Grab/744000159578119",
-      "title": "Manager II, Country IT (VN",
-      "source": "Grab",
-      "seenAt": "2026-11-04T19:42:53+07:00",
-      "status": "skipped"
-    },
-    "greenhouse:axon:8189009003": {
-      "url": "https://job-boards.greenhouse.io/axon/jobs/8189009003",
-      "title": "Field Deployment Engineer, Northern Europe",
-      "source": "Axon",
-      "seenAt": "2026-11-04T19:42:53+07:00",
-      "status": "skipped"
-    },
-    "greenhouse:axon:8188989003": {
-      "url": "https://job-boards.greenhouse.io/axon/jobs/8188989003",
-      "title": "Regional Support Manager, Northern Europe",
-      "source": "Axon",
-      "seenAt": "2026-11-04T19:42:53+07:00",
       "status": "skipped"
     },
     "itviec:money-forward-vietnam-co-ltd:chief-information-security-officer-money-forward-vietnam-co-ltd-3837": {
@@ -3907,6 +3872,34 @@
       "title": "AI Model Reinforcement Graduate (Platform Responsibility) - 2027 Start",
       "source": "TikTok",
       "seenAt": "2026-12-04T12:40:44+07:00",
+      "status": "skipped"
+    },
+    "smartrecruiters:Grab:744000165185071": {
+      "url": "https://jobs.smartrecruiters.com/Grab/744000165185071",
+      "title": "Senior Specialist, OneGrab Strategic project Insights & Planning",
+      "source": "Grab",
+      "seenAt": "2026-12-04T19:58:33+07:00",
+      "status": "skipped"
+    },
+    "greenhouse:axon:8189009003": {
+      "url": "https://job-boards.greenhouse.io/axon/jobs/8189009003",
+      "title": "Field Deployment Engineer, Northern Europe",
+      "source": "Axon",
+      "seenAt": "2026-12-04T19:58:33+07:00",
+      "status": "skipped"
+    },
+    "greenhouse:axon:8188989003": {
+      "url": "https://job-boards.greenhouse.io/axon/jobs/8188989003",
+      "title": "Regional Support Manager, Northern Europe",
+      "source": "Axon",
+      "seenAt": "2026-12-04T19:58:33+07:00",
+      "status": "skipped"
+    },
+    "greenhouse:opswat:4760753005": {
+      "url": "https://www.opswat.com/jobs/4760753005?gh_jid=4760753005",
+      "title": "Senior Network Engineer",
+      "source": "OPSWAT",
+      "seenAt": "2026-12-04T19:58:33+07:00",
       "status": "skipped"
     }
   }
