@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-04T06:48:16+07:00",
+  "updatedAt": "2026-12-04T12:40:44+07:00",
   "items": {
     "rss:simonwillison:d3b185d971abc0ea": {
       "url": "https://simonwillison.net/2026/Sep/29/openai-devday-2026-live-blog/",
@@ -3886,6 +3886,27 @@
       "title": "Senior Product Marketing Manager - Storage Security",
       "source": "OPSWAT",
       "seenAt": "2026-12-04T06:48:16+07:00",
+      "status": "skipped"
+    },
+    "smartrecruiters:BoschGroup:744000165159254": {
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165159254",
+      "title": "[BGSV] 30 Fresher Embedded Software Engineers (C/C++)",
+      "source": "Bosch",
+      "seenAt": "2026-12-04T12:40:44+07:00",
+      "status": "skipped"
+    },
+    "linkedin:4497380664": {
+      "url": "https://vn.linkedin.com/jobs/view/senior-ai-engineer-genai-data-science-sign-on-bonus-50m-vnd-at-axon-active-agile-software-development-company-4497380664",
+      "title": "Senior AI Engineer (GenAI & Data Science) (Sign-on Bonus 50M VND)",
+      "source": "Axon Active - Agile Software Development Company",
+      "seenAt": "2026-12-04T12:40:44+07:00",
+      "status": "skipped"
+    },
+    "linkedin:4497380803": {
+      "url": "https://vn.linkedin.com/jobs/view/ai-model-reinforcement-graduate-platform-responsibility-2027-start-at-tiktok-4497380803",
+      "title": "AI Model Reinforcement Graduate (Platform Responsibility) - 2027 Start",
+      "source": "TikTok",
+      "seenAt": "2026-12-04T12:40:44+07:00",
       "status": "skipped"
     }
   }
