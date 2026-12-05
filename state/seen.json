@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05T20:57:26+07:00",
+  "updatedAt": "2026-12-06T03:07:29+07:00",
   "items": {
     "rss:simonwillison:d3b185d971abc0ea": {
       "url": "https://simonwillison.net/2026/Sep/29/openai-devday-2026-live-blog/",
@@ -3893,6 +3893,20 @@
       "title": "Senior Network Engineer",
       "source": "OPSWAT",
       "seenAt": "2026-12-04T19:58:33+07:00",
+      "status": "skipped"
+    },
+    "linkedin:4489842257": {
+      "url": "https://vn.linkedin.com/jobs/view/senior-data-architect-at-hitachi-digital-services-4489842257",
+      "title": "Senior Data Architect",
+      "source": "Hitachi Digital Services",
+      "seenAt": "2026-12-06T03:07:29+07:00",
+      "status": "skipped"
+    },
+    "linkedin:4489845168": {
+      "url": "https://vn.linkedin.com/jobs/view/senior-data-scientist-at-hitachi-digital-services-4489845168",
+      "title": "Senior Data Scientist",
+      "source": "Hitachi Digital Services",
+      "seenAt": "2026-12-06T03:07:29+07:00",
       "status": "skipped"
     }
   }
