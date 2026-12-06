@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06T21:07:06+07:00",
+  "updatedAt": "2026-12-07T03:07:29+07:00",
   "items": {
     "rss:simonwillison:d3b185d971abc0ea": {
       "url": "https://simonwillison.net/2026/Sep/29/openai-devday-2026-live-blog/",
@@ -29,13 +29,6 @@
       "title": "Senior DevOps Engineer",
       "source": "Grab",
       "seenAt": "2026-10-28T24:44:55+07:00",
-      "status": "skipped"
-    },
-    "greenhouse:axon:8197809003": {
-      "url": "https://job-boards.greenhouse.io/axon/jobs/8197809003",
-      "title": "Strategic Account Executive, Air Majors",
-      "source": "Axon",
-      "seenAt": "2026-11-07T02:06:08+07:00",
       "status": "skipped"
     },
     "greenhouse:axon:7997833003": {
@@ -3915,6 +3908,21 @@
       "source": "Motorola Solutions",
       "seenAt": "2026-12-06T12:51:26+07:00",
       "status": "skipped"
+    },
+    "greenhouse:axon:8197809003": {
+      "url": "https://job-boards.greenhouse.io/axon/jobs/8197809003",
+      "title": "Strategic Account Executive, Air Majors",
+      "source": "Axon",
+      "seenAt": "2026-12-07T03:07:26+07:00",
+      "status": "skipped"
+    },
+    "linkedin:4373556090": {
+      "url": "https://vn.linkedin.com/jobs/view/principle-machine-learning-engineer-computer-vision-ai-algorithms-at-motorola-solutions-4373556090",
+      "title": "Principle Machine Learning Engineer (Computer Vision & AI Algorithms)",
+      "source": "Motorola Solutions",
+      "seenAt": "2026-12-07T03:07:29+07:00",
+      "digestAt": "2026-12-07T03:07:29+07:00",
+      "status": "sent"
     }
   }
 }
