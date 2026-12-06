@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06T03:07:29+07:00",
+  "updatedAt": "2026-12-06T12:51:26+07:00",
   "items": {
     "rss:simonwillison:d3b185d971abc0ea": {
       "url": "https://simonwillison.net/2026/Sep/29/openai-devday-2026-live-blog/",
@@ -29,13 +29,6 @@
       "title": "Senior DevOps Engineer",
       "source": "Grab",
       "seenAt": "2026-10-28T24:44:55+07:00",
-      "status": "skipped"
-    },
-    "greenhouse:axon:8194118003": {
-      "url": "https://job-boards.greenhouse.io/axon/jobs/8194118003",
-      "title": "Account Executive, Axon 911",
-      "source": "Axon",
-      "seenAt": "2026-11-06T12:09:14+07:00",
       "status": "skipped"
     },
     "greenhouse:axon:8197809003": {
@@ -3907,6 +3900,20 @@
       "title": "Senior Data Scientist",
       "source": "Hitachi Digital Services",
       "seenAt": "2026-12-06T03:07:29+07:00",
+      "status": "skipped"
+    },
+    "workday:nab:JR121894-1": {
+      "url": "https://nab.wd3.myworkdayjobs.com/en-US/nab_careers/job/Capital-Place-29-Lieu-Giai-Street-Ngoc-Ha-Ward-Hanoi-VNM/Network-Engineer---Tech-Lounge---AV_JR121894-1",
+      "title": "Analyst, AVVC Events Engineer - Tech Lounge & AV",
+      "source": "NAB Innovation Centre Vietnam",
+      "seenAt": "2026-12-06T12:51:26+07:00",
+      "status": "skipped"
+    },
+    "linkedin:4474774005": {
+      "url": "https://vn.linkedin.com/jobs/view/firmware-developer-at-motorola-solutions-4474774005",
+      "title": "Firmware Developer",
+      "source": "Motorola Solutions",
+      "seenAt": "2026-12-06T12:51:26+07:00",
       "status": "skipped"
     }
   }
