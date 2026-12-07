@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-07T03:07:29+07:00",
+  "updatedAt": "2026-12-07T13:16:41+07:00",
   "items": {
     "rss:simonwillison:d3b185d971abc0ea": {
       "url": "https://simonwillison.net/2026/Sep/29/openai-devday-2026-live-blog/",
@@ -3923,6 +3923,13 @@
       "seenAt": "2026-12-07T03:07:29+07:00",
       "digestAt": "2026-12-07T03:07:29+07:00",
       "status": "sent"
+    },
+    "smartrecruiters:BoschGroup:744000165623914": {
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165623914",
+      "title": "[SX/BSV-VN] SAP FICO Consultant",
+      "source": "Bosch",
+      "seenAt": "2026-12-07T13:16:41+07:00",
+      "status": "skipped"
     }
   }
 }
