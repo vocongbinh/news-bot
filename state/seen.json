@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-07T13:16:41+07:00",
+  "updatedAt": "2026-12-07T23:34:31+07:00",
   "items": {
     "rss:simonwillison:d3b185d971abc0ea": {
       "url": "https://simonwillison.net/2026/Sep/29/openai-devday-2026-live-blog/",
@@ -3930,6 +3930,42 @@
       "source": "Bosch",
       "seenAt": "2026-12-07T13:16:41+07:00",
       "status": "skipped"
+    },
+    "smartrecruiters:BoschGroup:744000165697419": {
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165697419",
+      "title": "[EPC2] Embedded Software Engineer Intern",
+      "source": "Bosch",
+      "seenAt": "2026-12-07T23:33:55+07:00",
+      "status": "skipped"
+    },
+    "smartrecruiters:BoschGroup:744000165694465": {
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165694465",
+      "title": "[EPC1] Embedded Software Engineer Intern",
+      "source": "Bosch",
+      "seenAt": "2026-12-07T23:33:55+07:00",
+      "status": "skipped"
+    },
+    "smartrecruiters:BoschGroup:744000165695734": {
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165695734",
+      "title": "[ETA] Embedded Software Engineer Intern",
+      "source": "Bosch",
+      "seenAt": "2026-12-07T23:33:55+07:00",
+      "status": "skipped"
+    },
+    "smartrecruiters:BoschGroup:744000165685600": {
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165685600",
+      "title": "[SO] Translation & Requirement Management Support Associate (proficient Japanese + English required)",
+      "source": "Bosch",
+      "seenAt": "2026-12-07T23:33:55+07:00",
+      "status": "skipped"
+    },
+    "linkedin:4465171480": {
+      "url": "https://vn.linkedin.com/jobs/view/ai-engineer-at-hitachi-digital-services-4465171480",
+      "title": "AI Engineer",
+      "source": "Hitachi Digital Services",
+      "seenAt": "2026-12-07T23:34:31+07:00",
+      "digestAt": "2026-12-07T23:34:31+07:00",
+      "status": "sent"
     }
   }
 }
