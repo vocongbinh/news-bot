@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-08T08:37:38+07:00",
+  "updatedAt": "2026-12-08T16:51:50+07:00",
   "items": {
     "rss:simonwillison:d3b185d971abc0ea": {
       "url": "https://simonwillison.net/2026/Sep/29/openai-devday-2026-live-blog/",
@@ -3974,6 +3974,69 @@
       "seenAt": "2026-12-08T08:37:38+07:00",
       "digestAt": "2026-12-08T08:37:38+07:00",
       "status": "sent"
+    },
+    "greenhouse:axon:8227875003": {
+      "url": "https://job-boards.greenhouse.io/axon/jobs/8227875003",
+      "title": "Senior Product Manager I, Records Compliance",
+      "source": "Axon",
+      "seenAt": "2026-12-08T16:51:50+07:00",
+      "status": "skipped"
+    },
+    "greenhouse:worldquant:4734410006": {
+      "url": "https://job-boards.greenhouse.io/worldquant/jobs/4734410006",
+      "title": "AI Engineer",
+      "source": "WorldQuant",
+      "seenAt": "2026-12-08T16:51:50+07:00",
+      "status": "skipped"
+    },
+    "smartrecruiters:BoschGroup:744000165920789": {
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165920789",
+      "title": "AI Engineer Intern (6-month fulltime Internship)",
+      "source": "Bosch",
+      "seenAt": "2026-12-08T16:51:50+07:00",
+      "status": "skipped"
+    },
+    "smartrecruiters:BoschGroup:744000165905929": {
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165905929",
+      "title": "Senior Process Engineer - Pipeline & Heat Treatment process (HcP/MFE2.12)",
+      "source": "Bosch",
+      "seenAt": "2026-12-08T16:51:50+07:00",
+      "status": "skipped"
+    },
+    "smartrecruiters:BoschGroup:744000165905149": {
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165905149",
+      "title": "Mechanical Design Engineer (Machine Design & Product Development)",
+      "source": "Bosch",
+      "seenAt": "2026-12-08T16:51:50+07:00",
+      "status": "skipped"
+    },
+    "smartrecruiters:BoschGroup:744000165900529": {
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165900529",
+      "title": "[Internship] Sales Planning Support Intern",
+      "source": "Bosch",
+      "seenAt": "2026-12-08T16:51:50+07:00",
+      "status": "skipped"
+    },
+    "smartrecruiters:BoschGroup:744000165900459": {
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165900459",
+      "title": "[Internship] AI & Automation Intern",
+      "source": "Bosch",
+      "seenAt": "2026-12-08T16:51:50+07:00",
+      "status": "skipped"
+    },
+    "smartrecruiters:BoschGroup:744000165898609": {
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165898609",
+      "title": "[Internship] HRBP Assistant Intern",
+      "source": "Bosch",
+      "seenAt": "2026-12-08T16:51:50+07:00",
+      "status": "skipped"
+    },
+    "linkedin:4496837759": {
+      "url": "https://vn.linkedin.com/jobs/view/senior-backend-software-engineer-at-motorola-solutions-4496837759",
+      "title": "Senior Backend Software Engineer",
+      "source": "Motorola Solutions",
+      "seenAt": "2026-12-08T16:51:50+07:00",
+      "status": "skipped"
     }
   }
 }
