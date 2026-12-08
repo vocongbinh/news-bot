@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-07T23:34:31+07:00",
+  "updatedAt": "2026-12-08T08:37:38+07:00",
   "items": {
     "rss:simonwillison:d3b185d971abc0ea": {
       "url": "https://simonwillison.net/2026/Sep/29/openai-devday-2026-live-blog/",
@@ -3965,6 +3965,14 @@
       "source": "Hitachi Digital Services",
       "seenAt": "2026-12-07T23:34:31+07:00",
       "digestAt": "2026-12-07T23:34:31+07:00",
+      "status": "sent"
+    },
+    "linkedin:4373558085": {
+      "url": "https://vn.linkedin.com/jobs/view/dot-net-system-application-developer-at-motorola-solutions-4373558085",
+      "title": "Dot Net System Application Developer",
+      "source": "Motorola Solutions",
+      "seenAt": "2026-12-08T08:37:38+07:00",
+      "digestAt": "2026-12-08T08:37:38+07:00",
       "status": "sent"
     }
   }
