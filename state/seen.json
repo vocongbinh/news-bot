@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-08T23:08:13+07:00",
+  "updatedAt": "2026-12-09T06:20:32+07:00",
   "items": {
     "rss:simonwillison:d3b185d971abc0ea": {
       "url": "https://simonwillison.net/2026/Sep/29/openai-devday-2026-live-blog/",
@@ -4057,6 +4057,13 @@
       "title": "Talented IT Graduates",
       "source": "Netcompany",
       "seenAt": "2026-12-08T23:08:13+07:00",
+      "status": "skipped"
+    },
+    "greenhouse:axon:7930339003": {
+      "url": "https://job-boards.greenhouse.io/axon/jobs/7930339003",
+      "title": "Principal Hardware Systems Architect, RF & Wireless (Remote Eligible | Relocation Assistance Available)",
+      "source": "Axon",
+      "seenAt": "2026-12-09T06:20:32+07:00",
       "status": "skipped"
     }
   }
