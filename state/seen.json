@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-08T16:51:50+07:00",
+  "updatedAt": "2026-12-08T23:08:13+07:00",
   "items": {
     "rss:simonwillison:d3b185d971abc0ea": {
       "url": "https://simonwillison.net/2026/Sep/29/openai-devday-2026-live-blog/",
@@ -4036,6 +4036,27 @@
       "title": "Senior Backend Software Engineer",
       "source": "Motorola Solutions",
       "seenAt": "2026-12-08T16:51:50+07:00",
+      "status": "skipped"
+    },
+    "greenhouse:opswat:4758966005": {
+      "url": "https://www.opswat.com/jobs/4758966005?gh_jid=4758966005",
+      "title": "AI Native Senior Software Engineer - MD Drive",
+      "source": "OPSWAT",
+      "seenAt": "2026-12-08T23:08:13+07:00",
+      "status": "skipped"
+    },
+    "smartrecruiters:BoschGroup:744000165952804": {
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165952804",
+      "title": "[BD] SAP O2C Functional Consultant",
+      "source": "Bosch",
+      "seenAt": "2026-12-08T23:08:13+07:00",
+      "status": "skipped"
+    },
+    "linkedin:4490136970": {
+      "url": "https://vn.linkedin.com/jobs/view/talented-it-graduates-at-netcompany-4490136970",
+      "title": "Talented IT Graduates",
+      "source": "Netcompany",
+      "seenAt": "2026-12-08T23:08:13+07:00",
       "status": "skipped"
     }
   }
