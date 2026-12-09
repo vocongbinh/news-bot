@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-09T16:42:39+07:00",
+  "updatedAt": "2026-12-10T01:37:24+07:00",
   "items": {
     "rss:simonwillison:d3b185d971abc0ea": {
       "url": "https://simonwillison.net/2026/Sep/29/openai-devday-2026-live-blog/",
@@ -29,13 +29,6 @@
       "title": "Senior DevOps Engineer",
       "source": "Grab",
       "seenAt": "2026-10-28T24:44:55+07:00",
-      "status": "skipped"
-    },
-    "greenhouse:axon:7997833003": {
-      "url": "https://job-boards.greenhouse.io/axon/jobs/7997833003",
-      "title": "iOS Engineer I",
-      "source": "Axon",
-      "seenAt": "2026-11-09T20:30:56+07:00",
       "status": "skipped"
     },
     "smartrecruiters:Grab:744000160801559": {
