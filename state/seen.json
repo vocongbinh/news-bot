@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-09T06:20:32+07:00",
+  "updatedAt": "2026-12-09T16:42:39+07:00",
   "items": {
     "rss:simonwillison:d3b185d971abc0ea": {
       "url": "https://simonwillison.net/2026/Sep/29/openai-devday-2026-live-blog/",
@@ -4065,6 +4065,43 @@
       "source": "Axon",
       "seenAt": "2026-12-09T06:20:32+07:00",
       "status": "skipped"
+    },
+    "smartrecruiters:Grab:744000166133609": {
+      "url": "https://jobs.smartrecruiters.com/Grab/744000166133609",
+      "title": "Marketplace Manager (Mobility)",
+      "source": "Grab",
+      "seenAt": "2026-12-09T16:42:36+07:00",
+      "status": "skipped"
+    },
+    "greenhouse:worldquant:4734413006": {
+      "url": "https://job-boards.greenhouse.io/worldquant/jobs/4734413006",
+      "title": "Software Engineer (Data & AI)",
+      "source": "WorldQuant",
+      "seenAt": "2026-12-09T16:42:36+07:00",
+      "status": "skipped"
+    },
+    "linkedin:4497923210": {
+      "url": "https://vn.linkedin.com/jobs/view/application-engineering-specialist-sap-ariba-strategic-sourcing-at-sap-4497923210",
+      "title": "Application Engineering Specialist - SAP Ariba Strategic Sourcing",
+      "source": "SAP",
+      "seenAt": "2026-12-09T16:42:36+07:00",
+      "status": "skipped"
+    },
+    "greenhouse:opswat:4762008005": {
+      "url": "https://www.opswat.com/jobs/4762008005?gh_jid=4762008005",
+      "title": "Machine Learning Engineer",
+      "source": "OPSWAT",
+      "seenAt": "2026-12-09T16:42:39+07:00",
+      "digestAt": "2026-12-09T16:42:39+07:00",
+      "status": "sent"
+    },
+    "linkedin:4499823665": {
+      "url": "https://vn.linkedin.com/jobs/view/backend-engineer-at-line-vietnam-4499823665",
+      "title": "Backend Engineer",
+      "source": "LINE VIETNAM",
+      "seenAt": "2026-12-09T16:42:39+07:00",
+      "digestAt": "2026-12-09T16:42:39+07:00",
+      "status": "sent"
     }
   }
 }
