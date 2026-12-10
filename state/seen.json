@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10T20:01:54+07:00",
+  "updatedAt": "2026-12-11T03:29:25+07:00",
   "items": {
     "rss:simonwillison:d3b185d971abc0ea": {
       "url": "https://simonwillison.net/2026/Sep/29/openai-devday-2026-live-blog/",
@@ -29,13 +29,6 @@
       "title": "Senior DevOps Engineer",
       "source": "Grab",
       "seenAt": "2026-10-28T24:44:55+07:00",
-      "status": "skipped"
-    },
-    "smartrecruiters:Grab:744000160801559": {
-      "url": "https://jobs.smartrecruiters.com/Grab/744000160801559",
-      "title": "Manager II, Country IT",
-      "source": "Grab",
-      "seenAt": "2026-11-10T20:10:16+07:00",
       "status": "skipped"
     },
     "workday:nab:JR122840-1": {
@@ -4116,6 +4109,35 @@
       "source": "Bosch",
       "seenAt": "2026-12-10T20:01:54+07:00",
       "status": "skipped"
+    },
+    "smartrecruiters:Grab:744000160801559": {
+      "url": "https://jobs.smartrecruiters.com/Grab/744000160801559",
+      "title": "Manager II, Country IT",
+      "source": "Grab",
+      "seenAt": "2026-12-11T03:29:16+07:00",
+      "status": "skipped"
+    },
+    "linkedin:4491378229": {
+      "url": "https://vn.linkedin.com/jobs/view/data-and-applied-scientist-successfactors-at-sap-4491378229",
+      "title": "Data and Applied Scientist - SuccessFactors",
+      "source": "SAP",
+      "seenAt": "2026-12-11T03:29:16+07:00",
+      "status": "skipped"
+    },
+    "linkedin:4499638889": {
+      "url": "https://vn.linkedin.com/jobs/view/sap-btp-ai-expert-at-st-engineering-management-services-vietnam-4499638889",
+      "title": "SAP BTP AI Expert",
+      "source": "ST Engineering Management Services Vietnam",
+      "seenAt": "2026-12-11T03:29:16+07:00",
+      "status": "skipped"
+    },
+    "linkedin:4499647433": {
+      "url": "https://vn.linkedin.com/jobs/view/middle-low-code-data-integration-ai-engineer-at-st-engineering-management-services-vietnam-4499647433",
+      "title": "Middle Low-Code & Data Integration, AI Engineer",
+      "source": "ST Engineering Management Services Vietnam",
+      "seenAt": "2026-12-11T03:29:25+07:00",
+      "digestAt": "2026-12-11T03:29:25+07:00",
+      "status": "sent"
     }
   }
 }
