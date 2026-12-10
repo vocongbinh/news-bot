@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10T01:37:24+07:00",
+  "updatedAt": "2026-12-10T09:40:59+07:00",
   "items": {
     "rss:simonwillison:d3b185d971abc0ea": {
       "url": "https://simonwillison.net/2026/Sep/29/openai-devday-2026-live-blog/",
@@ -4095,6 +4095,20 @@
       "seenAt": "2026-12-09T16:42:39+07:00",
       "digestAt": "2026-12-09T16:42:39+07:00",
       "status": "sent"
+    },
+    "greenhouse:axon:8197740003": {
+      "url": "https://job-boards.greenhouse.io/axon/jobs/8197740003",
+      "title": "Sr. Technical Account Manager, Enterprise",
+      "source": "Axon",
+      "seenAt": "2026-12-10T09:40:59+07:00",
+      "status": "skipped"
+    },
+    "greenhouse:opswat:4762090005": {
+      "url": "https://www.opswat.com/jobs/4762090005?gh_jid=4762090005",
+      "title": "Channel Sales Manager - Singapore",
+      "source": "OPSWAT",
+      "seenAt": "2026-12-10T09:40:59+07:00",
+      "status": "skipped"
     }
   }
 }
