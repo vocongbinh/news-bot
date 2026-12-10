@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10T09:40:59+07:00",
+  "updatedAt": "2026-12-10T20:01:54+07:00",
   "items": {
     "rss:simonwillison:d3b185d971abc0ea": {
       "url": "https://simonwillison.net/2026/Sep/29/openai-devday-2026-live-blog/",
@@ -4108,6 +4108,13 @@
       "title": "Channel Sales Manager - Singapore",
       "source": "OPSWAT",
       "seenAt": "2026-12-10T09:40:59+07:00",
+      "status": "skipped"
+    },
+    "smartrecruiters:BoschGroup:744000166370299": {
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166370299",
+      "title": "Internship - SAP Developer (JS, Java, ABAP, Fiori, BTP)",
+      "source": "Bosch",
+      "seenAt": "2026-12-10T20:01:54+07:00",
       "status": "skipped"
     }
   }
