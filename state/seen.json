@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-11T03:29:25+07:00",
+  "updatedAt": "2026-12-11T12:34:56+07:00",
   "items": {
     "rss:simonwillison:d3b185d971abc0ea": {
       "url": "https://simonwillison.net/2026/Sep/29/openai-devday-2026-live-blog/",
@@ -29,13 +29,6 @@
       "title": "Senior DevOps Engineer",
       "source": "Grab",
       "seenAt": "2026-10-28T24:44:55+07:00",
-      "status": "skipped"
-    },
-    "workday:nab:JR122840-1": {
-      "url": "https://nab.wd3.myworkdayjobs.com/en-US/nab_careers/job/Ho-Chi-Minh-City-Vietnam/Executive-Assistant_JR122840-1",
-      "title": "Executive Assistant",
-      "source": "NAB Innovation Centre Vietnam",
-      "seenAt": "2026-11-11T11:44:53+07:00",
       "status": "skipped"
     },
     "workday:nab:JR122871-1": {
@@ -4138,6 +4131,34 @@
       "seenAt": "2026-12-11T03:29:25+07:00",
       "digestAt": "2026-12-11T03:29:25+07:00",
       "status": "sent"
+    },
+    "greenhouse:axon:8232191003": {
+      "url": "https://job-boards.greenhouse.io/axon/jobs/8232191003",
+      "title": "Principal Wireless Systems Engineer, Radio Frequency (RF) | Remote-Eligible or Relocation Assistance Provided",
+      "source": "Axon",
+      "seenAt": "2026-12-11T12:34:56+07:00",
+      "status": "skipped"
+    },
+    "greenhouse:axon:8232211003": {
+      "url": "https://job-boards.greenhouse.io/axon/jobs/8232211003",
+      "title": "Senior Electrical Engineer, RF Schematic and Circuit Board Design | Remote-Eligible or Relocation Assistance Provided",
+      "source": "Axon",
+      "seenAt": "2026-12-11T12:34:56+07:00",
+      "status": "skipped"
+    },
+    "greenhouse:axon:8232190003": {
+      "url": "https://job-boards.greenhouse.io/axon/jobs/8232190003",
+      "title": "Senior Electrical Engineer, RF & Wireless Hardware (Chip-Down Design) | Remote-Eligible or Relocation Assistance Provided",
+      "source": "Axon",
+      "seenAt": "2026-12-11T12:34:56+07:00",
+      "status": "skipped"
+    },
+    "greenhouse:axon:8232020003": {
+      "url": "https://job-boards.greenhouse.io/axon/jobs/8232020003",
+      "title": "Staff Software Engineer (Embedded)",
+      "source": "Axon",
+      "seenAt": "2026-12-11T12:34:56+07:00",
+      "status": "skipped"
     }
   }
 }
