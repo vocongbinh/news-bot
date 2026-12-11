@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-11T20:43:30+07:00",
+  "updatedAt": "2026-12-12T04:38:01+07:00",
   "items": {
     "rss:simonwillison:d3b185d971abc0ea": {
       "url": "https://simonwillison.net/2026/Sep/29/openai-devday-2026-live-blog/",
@@ -30,14 +30,6 @@
       "source": "Grab",
       "seenAt": "2026-10-28T24:44:55+07:00",
       "status": "skipped"
-    },
-    "greenhouse:axon:7852733003": {
-      "url": "https://job-boards.greenhouse.io/axon/jobs/7852733003",
-      "title": "Embedded Software Engineer I",
-      "source": "Axon",
-      "seenAt": "2026-11-12T02:24:47+07:00",
-      "digestAt": "2026-11-12T02:24:47+07:00",
-      "status": "sent"
     },
     "smartrecruiters:Grab:744000161211059": {
       "url": "https://jobs.smartrecruiters.com/Grab/744000161211059",
@@ -4188,6 +4180,35 @@
       "source": "Bosch Global Software Technologies Vietnam",
       "seenAt": "2026-12-11T20:43:30+07:00",
       "digestAt": "2026-12-11T20:43:30+07:00",
+      "status": "sent"
+    },
+    "greenhouse:axon:7852733003": {
+      "url": "https://job-boards.greenhouse.io/axon/jobs/7852733003",
+      "title": "Embedded Software Engineer I",
+      "source": "Axon",
+      "seenAt": "2026-12-12T04:37:59+07:00",
+      "status": "skipped"
+    },
+    "workday:nab:JR122871-1": {
+      "url": "https://nab.wd3.myworkdayjobs.com/en-US/nab_careers/job/Hanoi-Vietnam/IT-IS--All-levels-_JR122871-1",
+      "title": "IT/IS (All levels)",
+      "source": "NAB Innovation Centre Vietnam",
+      "seenAt": "2026-12-12T04:37:59+07:00",
+      "status": "skipped"
+    },
+    "workday:nab:JR123251": {
+      "url": "https://nab.wd3.myworkdayjobs.com/en-US/nab_careers/job/Ho-Chi-Minh-City-Vietnam/Consultant--Talent-Learning-and-Culture_JR123251",
+      "title": "Consultant, Talent Learning and Culture",
+      "source": "NAB Innovation Centre Vietnam",
+      "seenAt": "2026-12-12T04:37:59+07:00",
+      "status": "skipped"
+    },
+    "linkedin:4483026469": {
+      "url": "https://vn.linkedin.com/jobs/view/software-developer-at-motorola-solutions-4483026469",
+      "title": "Software Developer",
+      "source": "Motorola Solutions",
+      "seenAt": "2026-12-12T04:38:01+07:00",
+      "digestAt": "2026-12-12T04:38:01+07:00",
       "status": "sent"
     }
   }
