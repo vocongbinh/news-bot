@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-12T20:42:27+07:00",
+  "updatedAt": "2026-12-13T03:19:33+07:00",
   "items": {
     "rss:simonwillison:d3b185d971abc0ea": {
       "url": "https://simonwillison.net/2026/Sep/29/openai-devday-2026-live-blog/",
@@ -4216,6 +4216,13 @@
       "title": "CRM and Data Analytics Lead",
       "source": "HSBC",
       "seenAt": "2026-12-12T20:42:27+07:00",
+      "status": "skipped"
+    },
+    "linkedin:4459311107": {
+      "url": "https://vn.linkedin.com/jobs/view/senior-software-engineer-my-opswat-portal-at-opswat-4459311107",
+      "title": "Senior Software Engineer - My OPSWAT Portal",
+      "source": "OPSWAT",
+      "seenAt": "2026-12-13T03:19:33+07:00",
       "status": "skipped"
     }
   }
