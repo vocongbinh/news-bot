@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13T18:44:01+07:00",
+  "updatedAt": "2026-12-14T02:40:22+07:00",
   "items": {
     "rss:simonwillison:d3b185d971abc0ea": {
       "url": "https://simonwillison.net/2026/Sep/29/openai-devday-2026-live-blog/",
@@ -29,13 +29,6 @@
       "title": "Senior DevOps Engineer",
       "source": "Grab",
       "seenAt": "2026-10-28T24:44:55+07:00",
-      "status": "skipped"
-    },
-    "smartrecruiters:Grab:744000161453364": {
-      "url": "https://jobs.smartrecruiters.com/Grab/744000161453364",
-      "title": "Lead Software Reliability Engineer, Defence",
-      "source": "Grab",
-      "seenAt": "2026-11-13T19:45:09+07:00",
       "status": "skipped"
     },
     "greenhouse:thoughtworks:7916649": {
@@ -4216,6 +4209,27 @@
       "title": "Senior Software Engineer, Gateway Platform",
       "source": "Grab",
       "seenAt": "2026-12-13T18:44:01+07:00",
+      "status": "skipped"
+    },
+    "smartrecruiters:Grab:744000161453364": {
+      "url": "https://jobs.smartrecruiters.com/Grab/744000161453364",
+      "title": "Lead Software Reliability Engineer, Defence",
+      "source": "Grab",
+      "seenAt": "2026-12-14T02:40:22+07:00",
+      "status": "skipped"
+    },
+    "workday:nab:JR122857": {
+      "url": "https://nab.wd3.myworkdayjobs.com/en-US/nab_careers/job/Ho-Chi-Minh-City-Vietnam/Finance-Controller_JR122857",
+      "title": "Finance Controller",
+      "source": "NAB Innovation Centre Vietnam",
+      "seenAt": "2026-12-14T02:40:22+07:00",
+      "status": "skipped"
+    },
+    "linkedin:4467804679": {
+      "url": "https://vn.linkedin.com/jobs/view/sap-fico-senior-consultant-at-hitachi-digital-services-4467804679",
+      "title": "SAP FICO Senior Consultant",
+      "source": "Hitachi Digital Services",
+      "seenAt": "2026-12-14T02:40:22+07:00",
       "status": "skipped"
     }
   }
