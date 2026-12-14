@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T19:29:38+07:00",
+  "updatedAt": "2026-12-15T04:53:46+07:00",
   "items": {
     "rss:simonwillison:d3b185d971abc0ea": {
       "url": "https://simonwillison.net/2026/Sep/29/openai-devday-2026-live-blog/",
@@ -4273,6 +4273,13 @@
       "title": "Finance Business Partner & Risk Management, Mobility Aftermarket Division",
       "source": "Bosch",
       "seenAt": "2026-12-14T19:29:38+07:00",
+      "status": "skipped"
+    },
+    "workday:nab:JR123270": {
+      "url": "https://nab.wd3.myworkdayjobs.com/en-US/nab_careers/job/Ho-Chi-Minh-City-Vietnam/Associate--Legal-and-CoSec-administration--6-month-contract-_JR123270",
+      "title": "Associate, Legal and CoSec administration (6-month contract)",
+      "source": "NAB Innovation Centre Vietnam",
+      "seenAt": "2026-12-15T04:53:46+07:00",
       "status": "skipped"
     }
   }
