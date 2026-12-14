@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T02:40:22+07:00",
+  "updatedAt": "2026-12-14T10:32:02+07:00",
   "items": {
     "rss:simonwillison:d3b185d971abc0ea": {
       "url": "https://simonwillison.net/2026/Sep/29/openai-devday-2026-live-blog/",
@@ -4231,6 +4231,28 @@
       "source": "Hitachi Digital Services",
       "seenAt": "2026-12-14T02:40:22+07:00",
       "status": "skipped"
+    },
+    "smartrecruiters:BoschGroup:744000166852041": {
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166852041",
+      "title": "[Bosch HcP - Internship] Digitization and Quality Intern",
+      "source": "Bosch",
+      "seenAt": "2026-12-14T10:31:59+07:00",
+      "status": "skipped"
+    },
+    "smartrecruiters:BoschGroup:744000166851805": {
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166851805",
+      "title": "[Bosch HcP - Internship] Quality Intern - Metallurgical",
+      "source": "Bosch",
+      "seenAt": "2026-12-14T10:31:59+07:00",
+      "status": "skipped"
+    },
+    "linkedin:4501915200": {
+      "url": "https://vn.linkedin.com/jobs/view/backend-developer-net-at-vietunion-online-services-corporation-payoo-4501915200",
+      "title": "Backend Developer (.Net)",
+      "source": "VietUnion Online Services Corporation (Payoo)",
+      "seenAt": "2026-12-14T10:32:02+07:00",
+      "digestAt": "2026-12-14T10:32:02+07:00",
+      "status": "sent"
     }
   }
 }
