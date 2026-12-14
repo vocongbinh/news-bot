@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T10:32:02+07:00",
+  "updatedAt": "2026-12-14T19:29:38+07:00",
   "items": {
     "rss:simonwillison:d3b185d971abc0ea": {
       "url": "https://simonwillison.net/2026/Sep/29/openai-devday-2026-live-blog/",
@@ -4253,6 +4253,27 @@
       "seenAt": "2026-12-14T10:32:02+07:00",
       "digestAt": "2026-12-14T10:32:02+07:00",
       "status": "sent"
+    },
+    "smartrecruiters:BoschGroup:744000166921105": {
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166921105",
+      "title": "Senior AI Engineer (Agent Systems & Databricks Platform), Mobility Aftermarket Division",
+      "source": "Bosch",
+      "seenAt": "2026-12-14T19:29:38+07:00",
+      "status": "skipped"
+    },
+    "smartrecruiters:BoschGroup:744000166892019": {
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166892019",
+      "title": "[EAA] Technical Project Manager",
+      "source": "Bosch",
+      "seenAt": "2026-12-14T19:29:38+07:00",
+      "status": "skipped"
+    },
+    "smartrecruiters:BoschGroup:744000166870699": {
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166870699",
+      "title": "Finance Business Partner & Risk Management, Mobility Aftermarket Division",
+      "source": "Bosch",
+      "seenAt": "2026-12-14T19:29:38+07:00",
+      "status": "skipped"
     }
   }
 }
