@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T04:53:46+07:00",
+  "updatedAt": "2026-12-15T16:49:12+07:00",
   "items": {
     "rss:simonwillison:d3b185d971abc0ea": {
       "url": "https://simonwillison.net/2026/Sep/29/openai-devday-2026-live-blog/",
@@ -30,102 +30,6 @@
       "source": "Grab",
       "seenAt": "2026-10-28T24:44:55+07:00",
       "status": "skipped"
-    },
-    "greenhouse:thoughtworks:7916649": {
-      "url": "https://www.thoughtworks.com/careers/jobs/7916649?gh_jid=7916649",
-      "title": "Lead Software Engineer (Fullstack - Node.js, React, Typescript, Java, Kotlin)",
-      "source": "Thoughtworks",
-      "seenAt": "2026-11-15T11:51:47+07:00",
-      "digestAt": "2026-11-15T11:51:47+07:00",
-      "status": "sent"
-    },
-    "greenhouse:thoughtworks:7920282": {
-      "url": "https://www.thoughtworks.com/careers/jobs/7920282?gh_jid=7920282",
-      "title": "Senior Fullstack Software Engineer (Node.js, React, Typescript, Java, Kotlin)",
-      "source": "Thoughtworks",
-      "seenAt": "2026-11-15T11:51:47+07:00",
-      "digestAt": "2026-11-15T11:51:47+07:00",
-      "status": "sent"
-    },
-    "greenhouse:axon:7336166003": {
-      "url": "https://job-boards.greenhouse.io/axon/jobs/7336166003",
-      "title": "Senior Backend Software Engineer II",
-      "source": "Axon",
-      "seenAt": "2026-11-15T11:51:47+07:00",
-      "digestAt": "2026-11-15T11:51:47+07:00",
-      "status": "sent"
-    },
-    "greenhouse:axon:7806690003": {
-      "url": "https://job-boards.greenhouse.io/axon/jobs/7806690003",
-      "title": "Backend Software Engineer",
-      "source": "Axon",
-      "seenAt": "2026-11-15T11:51:47+07:00",
-      "digestAt": "2026-11-15T11:51:47+07:00",
-      "status": "sent"
-    },
-    "workday:nab:JR121830": {
-      "url": "https://nab.wd3.myworkdayjobs.com/en-US/nab_careers/job/Hanoi-Vietnam/Senior-Full-Stack-Engineer---ECOM_JR121830",
-      "title": "Senior Full-Stack Engineer - ECOM",
-      "source": "NAB Innovation Centre Vietnam",
-      "seenAt": "2026-11-15T11:51:47+07:00",
-      "digestAt": "2026-11-15T11:51:47+07:00",
-      "status": "sent"
-    },
-    "workday:nab:JR121834": {
-      "url": "https://nab.wd3.myworkdayjobs.com/en-US/nab_careers/job/Hanoi-Vietnam/Lead-Full-Stack-Engineer---ECOM_JR121834",
-      "title": "Lead Full-Stack Engineer - ECOM",
-      "source": "NAB Innovation Centre Vietnam",
-      "seenAt": "2026-11-15T11:51:47+07:00",
-      "digestAt": "2026-11-15T11:51:47+07:00",
-      "status": "sent"
-    },
-    "greenhouse:axon:7694613003": {
-      "url": "https://job-boards.greenhouse.io/axon/jobs/7694613003",
-      "title": "Senior Backend Engineer I",
-      "source": "Axon",
-      "seenAt": "2026-11-15T11:51:47+07:00",
-      "digestAt": "2026-11-15T11:51:47+07:00",
-      "status": "sent"
-    },
-    "greenhouse:axon:7852740003": {
-      "url": "https://job-boards.greenhouse.io/axon/jobs/7852740003",
-      "title": "Senior Embedded Software Engineer I",
-      "source": "Axon",
-      "seenAt": "2026-11-15T11:51:47+07:00",
-      "digestAt": "2026-11-15T11:51:47+07:00",
-      "status": "sent"
-    },
-    "greenhouse:axon:7748612003": {
-      "url": "https://job-boards.greenhouse.io/axon/jobs/7748612003",
-      "title": "Senior Embedded Software Engineer II",
-      "source": "Axon",
-      "seenAt": "2026-11-15T11:51:47+07:00",
-      "digestAt": "2026-11-15T11:51:47+07:00",
-      "status": "sent"
-    },
-    "greenhouse:axon:6608719003": {
-      "url": "https://job-boards.greenhouse.io/axon/jobs/6608719003",
-      "title": "Senior Mobile iOS Engineer",
-      "source": "Axon",
-      "seenAt": "2026-11-15T11:51:47+07:00",
-      "digestAt": "2026-11-15T11:51:47+07:00",
-      "status": "sent"
-    },
-    "greenhouse:axon:7624046003": {
-      "url": "https://job-boards.greenhouse.io/axon/jobs/7624046003",
-      "title": "Staff Software Engineer",
-      "source": "Axon",
-      "seenAt": "2026-11-15T11:51:47+07:00",
-      "digestAt": "2026-11-15T11:51:47+07:00",
-      "status": "sent"
-    },
-    "greenhouse:axon:7694598003": {
-      "url": "https://job-boards.greenhouse.io/axon/jobs/7694598003",
-      "title": "Software Engineer I",
-      "source": "Axon",
-      "seenAt": "2026-11-15T11:51:47+07:00",
-      "digestAt": "2026-11-15T11:51:47+07:00",
-      "status": "sent"
     },
     "greenhouse:thoughtworks:7992089": {
       "url": "https://www.thoughtworks.com/careers/jobs/7992089?gh_jid=7992089",
@@ -4281,6 +4185,70 @@
       "source": "NAB Innovation Centre Vietnam",
       "seenAt": "2026-12-15T04:53:46+07:00",
       "status": "skipped"
+    },
+    "greenhouse:axon:7694613003": {
+      "url": "https://job-boards.greenhouse.io/axon/jobs/7694613003",
+      "title": "Senior Backend Software Engineer I",
+      "source": "Axon",
+      "seenAt": "2026-12-15T16:49:08+07:00",
+      "status": "skipped"
+    },
+    "greenhouse:axon:7336166003": {
+      "url": "https://job-boards.greenhouse.io/axon/jobs/7336166003",
+      "title": "Senior Backend Software Engineer II",
+      "source": "Axon",
+      "seenAt": "2026-12-15T16:49:08+07:00",
+      "status": "skipped"
+    },
+    "greenhouse:axon:7852740003": {
+      "url": "https://job-boards.greenhouse.io/axon/jobs/7852740003",
+      "title": "Senior Embedded Software Engineer I",
+      "source": "Axon",
+      "seenAt": "2026-12-15T16:49:08+07:00",
+      "status": "skipped"
+    },
+    "greenhouse:axon:7624046003": {
+      "url": "https://job-boards.greenhouse.io/axon/jobs/7624046003",
+      "title": "Staff Software Engineer",
+      "source": "Axon",
+      "seenAt": "2026-12-15T16:49:08+07:00",
+      "status": "skipped"
+    },
+    "smartrecruiters:BoschGroup:744000167080919": {
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167080919",
+      "title": "[EAV] Automotive Diagnostic Software Engineer (MA) 1 year contract",
+      "source": "Bosch",
+      "seenAt": "2026-12-15T16:49:08+07:00",
+      "status": "skipped"
+    },
+    "smartrecruiters:BoschGroup:744000167080729": {
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167080729",
+      "title": "[EAV] 05 Automotive Diagnostic Software Engineer",
+      "source": "Bosch",
+      "seenAt": "2026-12-15T16:49:08+07:00",
+      "status": "skipped"
+    },
+    "smartrecruiters:BoschGroup:744000167066028": {
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167066028",
+      "title": "[QMM] Admin Intern",
+      "source": "Bosch",
+      "seenAt": "2026-12-15T16:49:08+07:00",
+      "status": "skipped"
+    },
+    "linkedin:4455541674": {
+      "url": "https://vn.linkedin.com/jobs/view/staff-backend-engineer-hybrid-at-axon-networks-4455541674",
+      "title": "Staff Backend Engineer (Hybrid)",
+      "source": "AXON Networks",
+      "seenAt": "2026-12-15T16:49:08+07:00",
+      "status": "skipped"
+    },
+    "linkedin:4501291651": {
+      "url": "https://vn.linkedin.com/jobs/view/full-stack-java-developer-at-hitachi-digital-services-4501291651",
+      "title": "Full-Stack Java Developer",
+      "source": "Hitachi Digital Services",
+      "seenAt": "2026-12-15T16:49:12+07:00",
+      "digestAt": "2026-12-15T16:49:12+07:00",
+      "status": "sent"
     }
   }
 }
