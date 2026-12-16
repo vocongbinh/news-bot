@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T18:00:23+07:00",
+  "updatedAt": "2026-12-16T22:44:11+07:00",
   "items": {
     "rss:simonwillison:d3b185d971abc0ea": {
       "url": "https://simonwillison.net/2026/Sep/29/openai-devday-2026-live-blog/",
@@ -29,13 +29,6 @@
       "title": "Senior DevOps Engineer",
       "source": "Grab",
       "seenAt": "2026-10-28T24:44:55+07:00",
-      "status": "skipped"
-    },
-    "smartrecruiters:Grab:744000161754744": {
-      "url": "https://jobs.smartrecruiters.com/Grab/744000161754744",
-      "title": "Senior Software Engineer, Mobile (iOS)",
-      "source": "Grab",
-      "seenAt": "2026-11-16T20:17:01+07:00",
       "status": "skipped"
     },
     "greenhouse:axon:7827166003": {
@@ -4150,6 +4143,13 @@
       "title": "AI Engineer (Middle/Senior)",
       "source": "ST Engineering Management Services Vietnam",
       "seenAt": "2026-12-16T18:00:23+07:00",
+      "status": "skipped"
+    },
+    "smartrecruiters:Grab:744000161754744": {
+      "url": "https://jobs.smartrecruiters.com/Grab/744000161754744",
+      "title": "Senior Software Engineer, Mobile (iOS)",
+      "source": "Grab",
+      "seenAt": "2026-12-16T22:44:11+07:00",
       "status": "skipped"
     }
   }
