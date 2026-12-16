@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T01:21:18+07:00",
+  "updatedAt": "2026-12-16T07:52:07+07:00",
   "items": {
     "rss:simonwillison:d3b185d971abc0ea": {
       "url": "https://simonwillison.net/2026/Sep/29/openai-devday-2026-live-blog/",
@@ -4094,6 +4094,34 @@
       "title": "Technical Account Manager",
       "source": "Axon",
       "seenAt": "2026-12-16T01:21:18+07:00",
+      "status": "skipped"
+    },
+    "workday:nab:JR119697-2": {
+      "url": "https://nab.wd3.myworkdayjobs.com/en-US/nab_careers/job/Tower-A-The-Hallmark-Building-15-Tran-Bach-Dang-An-Khanh-Ward-Thu-Duc-Ho-Chi-Minh-City-VNM/Head-of-Engineering--Tech-Fraud---Scams---NAB-Vietnam_JR119697-2",
+      "title": "Head of Engineering, Tech Fraud & Scams - NAB Vietnam",
+      "source": "NAB Innovation Centre Vietnam",
+      "seenAt": "2026-12-16T07:52:07+07:00",
+      "status": "skipped"
+    },
+    "workday:nab:JR122147": {
+      "url": "https://nab.wd3.myworkdayjobs.com/en-US/nab_careers/job/Hanoi-Vietnam/Consultant--Design-System_JR122147",
+      "title": "Consultant, Design System (Engineering)",
+      "source": "NAB Innovation Centre Vietnam",
+      "seenAt": "2026-12-16T07:52:07+07:00",
+      "status": "skipped"
+    },
+    "workday:nab:JR121776": {
+      "url": "https://nab.wd3.myworkdayjobs.com/en-US/nab_careers/job/Ho-Chi-Minh-City-Vietnam/Product-Owner---Digital-Signals_JR121776",
+      "title": "Product Owner - Digital Signals",
+      "source": "NAB Innovation Centre Vietnam",
+      "seenAt": "2026-12-16T07:52:07+07:00",
+      "status": "skipped"
+    },
+    "workday:nab:JR121876": {
+      "url": "https://nab.wd3.myworkdayjobs.com/en-US/nab_careers/job/Ho-Chi-Minh-City-Vietnam/Head-of-Marketing---Group-Marketing_JR121876",
+      "title": "Head of Marketing - Group Marketing",
+      "source": "NAB Innovation Centre Vietnam",
+      "seenAt": "2026-12-16T07:52:07+07:00",
       "status": "skipped"
     }
   }
