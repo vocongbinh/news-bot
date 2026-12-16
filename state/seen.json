@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T12:44:36+07:00",
+  "updatedAt": "2026-12-16T18:00:23+07:00",
   "items": {
     "rss:simonwillison:d3b185d971abc0ea": {
       "url": "https://simonwillison.net/2026/Sep/29/openai-devday-2026-live-blog/",
@@ -4136,6 +4136,20 @@
       "title": "[Bosch HcP - Internship] Quality Management Systems Intern",
       "source": "Bosch",
       "seenAt": "2026-12-16T12:44:36+07:00",
+      "status": "skipped"
+    },
+    "smartrecruiters:BoschGroup:744000167365129": {
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167365129",
+      "title": "Hardware Internship for High-Performance Computing Platform (3–6 Months)",
+      "source": "Bosch",
+      "seenAt": "2026-12-16T18:00:23+07:00",
+      "status": "skipped"
+    },
+    "linkedin:4501860788": {
+      "url": "https://vn.linkedin.com/jobs/view/ai-engineer-middle-senior-at-st-engineering-management-services-vietnam-4501860788",
+      "title": "AI Engineer (Middle/Senior)",
+      "source": "ST Engineering Management Services Vietnam",
+      "seenAt": "2026-12-16T18:00:23+07:00",
       "status": "skipped"
     }
   }
