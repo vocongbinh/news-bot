@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17T18:23:10+07:00",
+  "updatedAt": "2026-12-18T24:48:06+07:00",
   "items": {
     "rss:simonwillison:d3b185d971abc0ea": {
       "url": "https://simonwillison.net/2026/Sep/29/openai-devday-2026-live-blog/",
@@ -4179,6 +4179,13 @@
       "title": "Senior AI Engineer (Sign-on Bonus 50M VND)",
       "source": "Axon Active - Agile Software Development Company",
       "seenAt": "2026-12-17T18:23:10+07:00",
+      "status": "skipped"
+    },
+    "greenhouse:opswat:4765465005": {
+      "url": "https://www.opswat.com/jobs/4765465005?gh_jid=4765465005",
+      "title": "Senior Sales Engineer",
+      "source": "OPSWAT",
+      "seenAt": "2026-12-18T24:48:06+07:00",
       "status": "skipped"
     }
   }
