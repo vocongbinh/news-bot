@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17T03:54:41+07:00",
+  "updatedAt": "2026-12-17T11:41:31+07:00",
   "items": {
     "rss:simonwillison:d3b185d971abc0ea": {
       "url": "https://simonwillison.net/2026/Sep/29/openai-devday-2026-live-blog/",
@@ -29,13 +29,6 @@
       "title": "Senior DevOps Engineer",
       "source": "Grab",
       "seenAt": "2026-10-28T24:44:55+07:00",
-      "status": "skipped"
-    },
-    "greenhouse:axon:7827166003": {
-      "url": "https://job-boards.greenhouse.io/axon/jobs/7827166003",
-      "title": "Regional Account Executive",
-      "source": "Axon",
-      "seenAt": "2026-11-17T04:48:53+07:00",
       "status": "skipped"
     },
     "workday:nab:JR120019-2": {
@@ -4151,6 +4144,14 @@
       "source": "Grab",
       "seenAt": "2026-12-16T22:44:11+07:00",
       "status": "skipped"
+    },
+    "greenhouse:opswat:4586298005": {
+      "url": "https://www.opswat.com/jobs/4586298005?gh_jid=4586298005",
+      "title": "Software Engineer",
+      "source": "OPSWAT",
+      "seenAt": "2026-12-17T11:41:31+07:00",
+      "digestAt": "2026-12-17T11:41:31+07:00",
+      "status": "sent"
     }
   }
 }
