@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18T24:48:06+07:00",
+  "updatedAt": "2026-12-18T10:57:31+07:00",
   "items": {
     "rss:simonwillison:d3b185d971abc0ea": {
       "url": "https://simonwillison.net/2026/Sep/29/openai-devday-2026-live-blog/",
@@ -4186,6 +4186,13 @@
       "title": "Senior Sales Engineer",
       "source": "OPSWAT",
       "seenAt": "2026-12-18T24:48:06+07:00",
+      "status": "skipped"
+    },
+    "linkedin:4502482699": {
+      "url": "https://vn.linkedin.com/jobs/view/senior-coreapp-engineer-at-hitachi-digital-services-4502482699",
+      "title": "Senior CoreApp Engineer",
+      "source": "Hitachi Digital Services",
+      "seenAt": "2026-12-18T10:57:31+07:00",
       "status": "skipped"
     }
   }
