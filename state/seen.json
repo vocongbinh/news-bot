@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T10:53:37+07:00",
+  "updatedAt": "2026-12-19T17:25:32+07:00",
   "items": {
     "rss:simonwillison:d3b185d971abc0ea": {
       "url": "https://simonwillison.net/2026/Sep/29/openai-devday-2026-live-blog/",
@@ -29,20 +29,6 @@
       "title": "Senior DevOps Engineer",
       "source": "Grab",
       "seenAt": "2026-10-28T24:44:55+07:00",
-      "status": "skipped"
-    },
-    "smartrecruiters:Grab:744000162429669": {
-      "url": "https://jobs.smartrecruiters.com/Grab/744000162429669",
-      "title": "Senior Associate, Driver Engagement & Social Strategy",
-      "source": "Grab",
-      "seenAt": "2026-11-19T12:56:16+07:00",
-      "status": "skipped"
-    },
-    "greenhouse:axon:8207805003": {
-      "url": "https://job-boards.greenhouse.io/axon/jobs/8207805003",
-      "title": "Director of Sales, Corrections (Remote)",
-      "source": "Axon",
-      "seenAt": "2026-11-19T12:56:16+07:00",
       "status": "skipped"
     },
     "workday:nab:JR122979": {
@@ -4256,6 +4242,41 @@
       "title": "Security Consultant - Group Security",
       "source": "NAB Innovation Centre Vietnam",
       "seenAt": "2026-12-19T10:53:37+07:00",
+      "status": "skipped"
+    },
+    "smartrecruiters:Grab:744000166882979": {
+      "url": "https://jobs.smartrecruiters.com/Grab/744000166882979",
+      "title": "Senior Associate, Driver Engagement & Social Strategy",
+      "source": "Grab",
+      "seenAt": "2026-12-19T17:25:32+07:00",
+      "status": "skipped"
+    },
+    "greenhouse:axon:8207805003": {
+      "url": "https://job-boards.greenhouse.io/axon/jobs/8207805003",
+      "title": "Director of Sales, Corrections (Remote)",
+      "source": "Axon",
+      "seenAt": "2026-12-19T17:25:32+07:00",
+      "status": "skipped"
+    },
+    "linkedin:4406622781": {
+      "url": "https://vn.linkedin.com/jobs/view/sap-abap-consultant-at-hitachi-digital-services-4406622781",
+      "title": "SAP ABAP Consultant",
+      "source": "Hitachi Digital Services",
+      "seenAt": "2026-12-19T17:25:32+07:00",
+      "status": "skipped"
+    },
+    "linkedin:4479799455": {
+      "url": "https://vn.linkedin.com/jobs/view/senior-system-development-engineer-at-motorola-solutions-4479799455",
+      "title": "Senior System Development Engineer",
+      "source": "Motorola Solutions",
+      "seenAt": "2026-12-19T17:25:32+07:00",
+      "status": "skipped"
+    },
+    "linkedin:4434333451": {
+      "url": "https://vn.linkedin.com/jobs/view/energy-internship-at-hitachi-digital-services-4434333451",
+      "title": "Energy Internship",
+      "source": "Hitachi Digital Services",
+      "seenAt": "2026-12-19T17:25:32+07:00",
       "status": "skipped"
     }
   }
