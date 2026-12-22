@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T12:36:21+07:00",
+  "updatedAt": "2026-12-22T19:21:32+07:00",
   "items": {
     "rss:simonwillison:d3b185d971abc0ea": {
       "url": "https://simonwillison.net/2026/Sep/29/openai-devday-2026-live-blog/",
@@ -3314,6 +3314,63 @@
       "source": "Bosch",
       "seenAt": "2026-12-22T12:36:21+07:00",
       "status": "skipped"
+    },
+    "greenhouse:agoda:8508762": {
+      "url": "https://job-boards.greenhouse.io/agoda/jobs/8508762",
+      "title": "Strategic Account Manager (Ho Chi Minh)",
+      "source": "Agoda",
+      "seenAt": "2026-12-22T19:21:25+07:00",
+      "status": "skipped"
+    },
+    "ashby:airwallex:6951af84-e9f9-45d8-a2dd-95daa4227a67": {
+      "url": "https://jobs.ashbyhq.com/airwallex/6951af84-e9f9-45d8-a2dd-95daa4227a67",
+      "title": "Manager, Business Development, SME & Growth",
+      "source": "Airwallex",
+      "seenAt": "2026-12-22T19:21:25+07:00",
+      "status": "skipped"
+    },
+    "smartrecruiters:BoschGroup:744000168457429": {
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168457429",
+      "title": "[ICS] Internal Audit Lead",
+      "source": "Bosch",
+      "seenAt": "2026-12-22T19:21:25+07:00",
+      "status": "skipped"
+    },
+    "smartrecruiters:BoschGroup:744000168457349": {
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168457349",
+      "title": "[ICS] Senior Internal Audit",
+      "source": "Bosch",
+      "seenAt": "2026-12-22T19:21:25+07:00",
+      "status": "skipped"
+    },
+    "smartrecruiters:BoschGroup:744000168457169": {
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168457169",
+      "title": "[EMN] Hardware Internship for High-Performance Computing Platform (3–6 Months)",
+      "source": "Bosch",
+      "seenAt": "2026-12-22T19:21:25+07:00",
+      "status": "skipped"
+    },
+    "smartrecruiters:BoschGroup:744000168456389": {
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168456389",
+      "title": "[SX/EIT-MM] Senior Embedded Engineer (8+ years of experience)",
+      "source": "Bosch",
+      "seenAt": "2026-12-22T19:21:25+07:00",
+      "status": "skipped"
+    },
+    "linkedin:4504414928": {
+      "url": "https://vn.linkedin.com/jobs/view/senior-ai-engineer-agent-systems-databricks-platform-mobility-aftermarket-division-at-bosch-vietnam-4504414928",
+      "title": "Senior AI Engineer (Agent Systems & Databricks Platform), Mobility Aftermarket Division",
+      "source": "Bosch Vietnam",
+      "seenAt": "2026-12-22T19:21:25+07:00",
+      "status": "skipped"
+    },
+    "greenhouse:worldquant:4388442006": {
+      "url": "https://job-boards.greenhouse.io/worldquant/jobs/4388442006",
+      "title": "Full-stack Engineer (Front-end focus)",
+      "source": "WorldQuant",
+      "seenAt": "2026-12-22T19:21:32+07:00",
+      "digestAt": "2026-12-22T19:21:32+07:00",
+      "status": "sent"
     }
   }
 }
