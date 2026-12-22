@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T19:21:32+07:00",
+  "updatedAt": "2026-12-23T01:58:04+07:00",
   "items": {
     "rss:simonwillison:d3b185d971abc0ea": {
       "url": "https://simonwillison.net/2026/Sep/29/openai-devday-2026-live-blog/",
@@ -29,13 +29,6 @@
       "title": "Senior DevOps Engineer",
       "source": "Grab",
       "seenAt": "2026-10-28T24:44:55+07:00",
-      "status": "skipped"
-    },
-    "linkedin:4458931077": {
-      "url": "https://vn.linkedin.com/jobs/view/content-quality-and-evaluation-project-intern-ai-data-service-operations-2026-start-at-tiktok-4458931077",
-      "title": "Content Quality and Evaluation Project Intern (AI Data Service Operations) - 2026 Start",
-      "source": "TikTok",
-      "seenAt": "2026-11-22T19:58:17+07:00",
       "status": "skipped"
     },
     "greenhouse:axon:8042613003": {
