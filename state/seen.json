@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T03:56:10+07:00",
+  "updatedAt": "2026-12-22T12:36:21+07:00",
   "items": {
     "rss:simonwillison:d3b185d971abc0ea": {
       "url": "https://simonwillison.net/2026/Sep/29/openai-devday-2026-live-blog/",
@@ -30,21 +30,6 @@
       "source": "Grab",
       "seenAt": "2026-10-28T24:44:55+07:00",
       "status": "skipped"
-    },
-    "greenhouse:axon:8031372003": {
-      "url": "https://job-boards.greenhouse.io/axon/jobs/8031372003",
-      "title": "Technical Account Manager - C-UAS",
-      "source": "Axon",
-      "seenAt": "2026-11-22T12:07:39+07:00",
-      "status": "skipped"
-    },
-    "linkedin:4493312978": {
-      "url": "https://vn.linkedin.com/jobs/view/data-platform-engineer-at-gotymex-4493312978",
-      "title": "Data Platform Engineer",
-      "source": "GoTymeX",
-      "seenAt": "2026-11-22T12:07:42+07:00",
-      "digestAt": "2026-11-22T12:07:42+07:00",
-      "status": "sent"
     },
     "linkedin:4458931077": {
       "url": "https://vn.linkedin.com/jobs/view/content-quality-and-evaluation-project-intern-ai-data-service-operations-2026-start-at-tiktok-4458931077",
@@ -3273,6 +3258,62 @@
       "seenAt": "2026-12-22T03:56:10+07:00",
       "digestAt": "2026-12-22T03:56:10+07:00",
       "status": "sent"
+    },
+    "greenhouse:axon:8031372003": {
+      "url": "https://job-boards.greenhouse.io/axon/jobs/8031372003",
+      "title": "Technical Account Manager - C-UAS",
+      "source": "Axon",
+      "seenAt": "2026-12-22T12:36:21+07:00",
+      "status": "skipped"
+    },
+    "greenhouse:opswat:4766447005": {
+      "url": "https://www.opswat.com/jobs/4766447005?gh_jid=4766447005",
+      "title": "Senior Agentic Software Engineer - Finance",
+      "source": "OPSWAT",
+      "seenAt": "2026-12-22T12:36:21+07:00",
+      "status": "skipped"
+    },
+    "smartrecruiters:BoschGroup:744000168451689": {
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168451689",
+      "title": "[SX/EIT-MM] SAP SD/FICO/EWM Consultant (2+ years of experience)",
+      "source": "Bosch",
+      "seenAt": "2026-12-22T12:36:21+07:00",
+      "status": "skipped"
+    },
+    "smartrecruiters:BoschGroup:744000168450649": {
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168450649",
+      "title": "[SX/BSV-VN] Android Engineer Intern (Embedded/Automotive domain)",
+      "source": "Bosch",
+      "seenAt": "2026-12-22T12:36:21+07:00",
+      "status": "skipped"
+    },
+    "smartrecruiters:BoschGroup:744000168450079": {
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168450079",
+      "title": "[EIT] Product Owner - Home Appliances Domain",
+      "source": "Bosch",
+      "seenAt": "2026-12-22T12:36:21+07:00",
+      "status": "skipped"
+    },
+    "smartrecruiters:BoschGroup:744000168392269": {
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168392269",
+      "title": "[EAA] Technical Project Manager (Embedded/Automotive Domain)",
+      "source": "Bosch",
+      "seenAt": "2026-12-22T12:36:21+07:00",
+      "status": "skipped"
+    },
+    "smartrecruiters:BoschGroup:744000168384274": {
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168384274",
+      "title": "[SX/EIT-MM] Senior Embedded C++ Engineer (5+ years of experience)",
+      "source": "Bosch",
+      "seenAt": "2026-12-22T12:36:21+07:00",
+      "status": "skipped"
+    },
+    "smartrecruiters:BoschGroup:744000168372724": {
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168372724",
+      "title": "[Internship] Planning Support Intern (Logistics Planning - Japanese speaking)",
+      "source": "Bosch",
+      "seenAt": "2026-12-22T12:36:21+07:00",
+      "status": "skipped"
     }
   }
 }
