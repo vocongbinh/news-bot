@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-23T11:49:33+07:00",
+  "updatedAt": "2026-12-23T18:57:12+07:00",
   "items": {
     "rss:simonwillison:d3b185d971abc0ea": {
       "url": "https://simonwillison.net/2026/Sep/29/openai-devday-2026-live-blog/",
@@ -29,41 +29,6 @@
       "title": "Senior DevOps Engineer",
       "source": "Grab",
       "seenAt": "2026-10-28T24:44:55+07:00",
-      "status": "skipped"
-    },
-    "greenhouse:axon:8043302003": {
-      "url": "https://job-boards.greenhouse.io/axon/jobs/8043302003",
-      "title": "Mission Engineer - Miami",
-      "source": "Axon",
-      "seenAt": "2026-11-23T12:48:26+07:00",
-      "status": "skipped"
-    },
-    "greenhouse:axon:8043303003": {
-      "url": "https://job-boards.greenhouse.io/axon/jobs/8043303003",
-      "title": "Mission Engineer - Orlando & Seiminole County",
-      "source": "Axon",
-      "seenAt": "2026-11-23T12:48:26+07:00",
-      "status": "skipped"
-    },
-    "greenhouse:axon:8043306003": {
-      "url": "https://job-boards.greenhouse.io/axon/jobs/8043306003",
-      "title": "Mission Engineer - Pasco County",
-      "source": "Axon",
-      "seenAt": "2026-11-23T12:48:26+07:00",
-      "status": "skipped"
-    },
-    "greenhouse:axon:8043304003": {
-      "url": "https://job-boards.greenhouse.io/axon/jobs/8043304003",
-      "title": "Mission Engineer - Port St. Lucie, Florida",
-      "source": "Axon",
-      "seenAt": "2026-11-23T12:48:26+07:00",
-      "status": "skipped"
-    },
-    "greenhouse:axon:8043315003": {
-      "url": "https://job-boards.greenhouse.io/axon/jobs/8043315003",
-      "title": "Mission Engineer - Tampa",
-      "source": "Axon",
-      "seenAt": "2026-11-23T12:48:26+07:00",
       "status": "skipped"
     },
     "ashby:airwallex:b79d2500-aabc-42c6-a007-1b699b485641": {
@@ -3490,6 +3455,69 @@
       "seenAt": "2026-12-23T11:49:33+07:00",
       "digestAt": "2026-12-23T11:49:33+07:00",
       "status": "sent"
+    },
+    "smartrecruiters:Grab:744000168702172": {
+      "url": "https://jobs.smartrecruiters.com/Grab/744000168702172",
+      "title": "Lead Software Engineer, Streaming Data",
+      "source": "Grab",
+      "seenAt": "2026-12-23T18:57:12+07:00",
+      "status": "skipped"
+    },
+    "greenhouse:opswat:4766764005": {
+      "url": "https://www.opswat.com/jobs/4766764005?gh_jid=4766764005",
+      "title": "Senior Data Engineer",
+      "source": "OPSWAT",
+      "seenAt": "2026-12-23T18:57:12+07:00",
+      "status": "skipped"
+    },
+    "workday:nab:JR122006": {
+      "url": "https://nab.wd3.myworkdayjobs.com/en-US/nab_careers/job/Hanoi-Vietnam/Senior-AI-Ops-Engineer---AI-Platforms_JR122006",
+      "title": "Senior AI Ops Engineer - AI Platforms",
+      "source": "NAB Innovation Centre Vietnam",
+      "seenAt": "2026-12-23T18:57:12+07:00",
+      "status": "skipped"
+    },
+    "workday:nab:JR122010": {
+      "url": "https://nab.wd3.myworkdayjobs.com/en-US/nab_careers/job/Hanoi-Vietnam/Senior-AI-Engineer---AI-Platforms_JR122010",
+      "title": "Senior AI Engineer - AI Platforms",
+      "source": "NAB Innovation Centre Vietnam",
+      "seenAt": "2026-12-23T18:57:12+07:00",
+      "status": "skipped"
+    },
+    "workday:nab:JR122012": {
+      "url": "https://nab.wd3.myworkdayjobs.com/en-US/nab_careers/job/Hanoi-Vietnam/Lead-AI-Platforms-Engineer_JR122012",
+      "title": "Lead AI Platforms Engineer",
+      "source": "NAB Innovation Centre Vietnam",
+      "seenAt": "2026-12-23T18:57:12+07:00",
+      "status": "skipped"
+    },
+    "workday:nab:JR123393": {
+      "url": "https://nab.wd3.myworkdayjobs.com/en-US/nab_careers/job/Hanoi-Vietnam/Associate--Sanctions-Data-Operations_JR123393",
+      "title": "Associate, Sanctions Data Operations",
+      "source": "NAB Innovation Centre Vietnam",
+      "seenAt": "2026-12-23T18:57:12+07:00",
+      "status": "skipped"
+    },
+    "workday:nab:JR121923": {
+      "url": "https://nab.wd3.myworkdayjobs.com/en-US/nab_careers/job/Ho-Chi-Minh-City-Vietnam/Senior-Java-Engineer---C-IB_JR121923",
+      "title": "Senior Java Engineer - C&IB",
+      "source": "NAB Innovation Centre Vietnam",
+      "seenAt": "2026-12-23T18:57:12+07:00",
+      "status": "skipped"
+    },
+    "smartrecruiters:BoschGroup:744000168688339": {
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168688339",
+      "title": "[SO] Automation Test Engineer",
+      "source": "Bosch",
+      "seenAt": "2026-12-23T18:57:12+07:00",
+      "status": "skipped"
+    },
+    "smartrecruiters:BoschGroup:744000168678094": {
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168678094",
+      "title": "[EAA] Technical Project Manager (TPM - Embedded Domain)",
+      "source": "Bosch",
+      "seenAt": "2026-12-23T18:57:12+07:00",
+      "status": "skipped"
     }
   }
 }
