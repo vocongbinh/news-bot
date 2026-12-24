@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T11:54:40+07:00",
+  "updatedAt": "2026-12-24T19:01:58+07:00",
   "items": {
     "rss:simonwillison:d3b185d971abc0ea": {
       "url": "https://simonwillison.net/2026/Sep/29/openai-devday-2026-live-blog/",
@@ -29,13 +29,6 @@
       "title": "Senior DevOps Engineer",
       "source": "Grab",
       "seenAt": "2026-10-28T24:44:55+07:00",
-      "status": "skipped"
-    },
-    "greenhouse:agoda:8401692": {
-      "url": "https://job-boards.greenhouse.io/agoda/jobs/8401692",
-      "title": "Regional Manager, Regional Management Office",
-      "source": "Agoda",
-      "seenAt": "2026-11-24T15:26:38+07:00",
       "status": "skipped"
     },
     "linkedin:4381575787": {
@@ -3505,6 +3498,20 @@
       "seenAt": "2026-12-24T11:54:40+07:00",
       "digestAt": "2026-12-24T11:54:40+07:00",
       "status": "sent"
+    },
+    "greenhouse:agoda:8401692": {
+      "url": "https://job-boards.greenhouse.io/agoda/jobs/8401692",
+      "title": "Regional Manager, Regional Management Office",
+      "source": "Agoda",
+      "seenAt": "2026-12-24T19:01:58+07:00",
+      "status": "skipped"
+    },
+    "linkedin:4504975093": {
+      "url": "https://vn.linkedin.com/jobs/view/senior-robotics-ai-engineer-at-hitachi-digital-services-4504975093",
+      "title": "Senior Robotics & AI Engineer",
+      "source": "Hitachi Digital Services",
+      "seenAt": "2026-12-24T19:01:58+07:00",
+      "status": "skipped"
     }
   }
 }
