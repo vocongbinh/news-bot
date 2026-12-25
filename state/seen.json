@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-25T01:30:04+07:00",
+  "updatedAt": "2026-12-25T11:40:59+07:00",
   "items": {
     "rss:simonwillison:d3b185d971abc0ea": {
       "url": "https://simonwillison.net/2026/Sep/29/openai-devday-2026-live-blog/",
@@ -3490,6 +3490,20 @@
       "title": "Senior Robotics & AI Engineer",
       "source": "Hitachi Digital Services",
       "seenAt": "2026-12-24T19:01:58+07:00",
+      "status": "skipped"
+    },
+    "smartrecruiters:BoschGroup:744000168964449": {
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168964449",
+      "title": "Service Engineer Joining Solutions, Drive & Control Division",
+      "source": "Bosch",
+      "seenAt": "2026-12-25T11:40:59+07:00",
+      "status": "skipped"
+    },
+    "linkedin:4504999543": {
+      "url": "https://vn.linkedin.com/jobs/view/junior-developer-c%2B%2B-python-at-endava-4504999543",
+      "title": "Junior Developer (C++/ Python)",
+      "source": "Endava",
+      "seenAt": "2026-12-25T11:40:59+07:00",
       "status": "skipped"
     }
   }
