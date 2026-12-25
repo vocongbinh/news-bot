@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-25T11:40:59+07:00",
+  "updatedAt": "2026-12-25T18:53:36+07:00",
   "items": {
     "rss:simonwillison:d3b185d971abc0ea": {
       "url": "https://simonwillison.net/2026/Sep/29/openai-devday-2026-live-blog/",
@@ -29,34 +29,6 @@
       "title": "Senior DevOps Engineer",
       "source": "Grab",
       "seenAt": "2026-10-28T24:44:55+07:00",
-      "status": "skipped"
-    },
-    "smartrecruiters:Grab:744000163603419": {
-      "url": "https://jobs.smartrecruiters.com/Grab/744000163603419",
-      "title": "Assistant Marketing Manager - Mobility Expansion, Vietnam",
-      "source": "Grab",
-      "seenAt": "2026-11-25T14:00:54+07:00",
-      "status": "skipped"
-    },
-    "greenhouse:axon:7780281003": {
-      "url": "https://job-boards.greenhouse.io/axon/jobs/7780281003",
-      "title": "Training Logistics and Operations Manager (LATAM)",
-      "source": "Axon",
-      "seenAt": "2026-11-25T14:00:54+07:00",
-      "status": "skipped"
-    },
-    "workday:nab:JR123053": {
-      "url": "https://nab.wd3.myworkdayjobs.com/en-US/nab_careers/job/Hanoi-Vietnam/Admin---Receptionist_JR123053",
-      "title": "Admin & Receptionist",
-      "source": "NAB Innovation Centre Vietnam",
-      "seenAt": "2026-11-25T14:00:54+07:00",
-      "status": "skipped"
-    },
-    "smartrecruiters:BoschGroup:744000163602459": {
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000163602459",
-      "title": "[BDO] Internal Communication & Admin Intern",
-      "source": "Bosch",
-      "seenAt": "2026-11-25T14:00:54+07:00",
       "status": "skipped"
     },
     "workday:nab:JR122341": {
@@ -3504,6 +3476,34 @@
       "title": "Junior Developer (C++/ Python)",
       "source": "Endava",
       "seenAt": "2026-12-25T11:40:59+07:00",
+      "status": "skipped"
+    },
+    "smartrecruiters:Grab:744000166883041": {
+      "url": "https://jobs.smartrecruiters.com/Grab/744000166883041",
+      "title": "Assistant Marketing Manager - Mobility Expansion, Vietnam",
+      "source": "Grab",
+      "seenAt": "2026-12-25T18:53:36+07:00",
+      "status": "skipped"
+    },
+    "greenhouse:axon:7780281003": {
+      "url": "https://job-boards.greenhouse.io/axon/jobs/7780281003",
+      "title": "Training Logistics and Operations Manager (LATAM)",
+      "source": "Axon",
+      "seenAt": "2026-12-25T18:53:36+07:00",
+      "status": "skipped"
+    },
+    "smartrecruiters:BoschGroup:744000168972919": {
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168972919",
+      "title": "10 Sales Admin & Accounts Receivable Specialist (English & Japanese – JLPT N2+)",
+      "source": "Bosch",
+      "seenAt": "2026-12-25T18:53:36+07:00",
+      "status": "skipped"
+    },
+    "smartrecruiters:BoschGroup:744000168970669": {
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168970669",
+      "title": "[COR] Social Media Intern",
+      "source": "Bosch",
+      "seenAt": "2026-12-25T18:53:36+07:00",
       "status": "skipped"
     }
   }
