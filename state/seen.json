@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T11:38:22+07:00",
+  "updatedAt": "2026-12-26T18:23:39+07:00",
   "items": {
     "rss:simonwillison:d3b185d971abc0ea": {
       "url": "https://simonwillison.net/2026/Sep/29/openai-devday-2026-live-blog/",
@@ -29,34 +29,6 @@
       "title": "Senior DevOps Engineer",
       "source": "Grab",
       "seenAt": "2026-10-28T24:44:55+07:00",
-      "status": "skipped"
-    },
-    "ashby:airwallex:d1d0116d-7edb-4b15-87bc-4dbd74bc83e0": {
-      "url": "https://jobs.ashbyhq.com/airwallex/d1d0116d-7edb-4b15-87bc-4dbd74bc83e0",
-      "title": "Business Development Manager, SME & Growth",
-      "source": "Airwallex",
-      "seenAt": "2026-11-26T13:54:06+07:00",
-      "status": "skipped"
-    },
-    "smartrecruiters:BoschGroup:744000163808919": {
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000163808919",
-      "title": "[Bosch HcP - Internship] Production Maintenance Intern",
-      "source": "Bosch",
-      "seenAt": "2026-11-26T13:54:06+07:00",
-      "status": "skipped"
-    },
-    "smartrecruiters:BoschGroup:744000163802249": {
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000163802249",
-      "title": "[CTG] Financial Data Analyst Intern",
-      "source": "Bosch",
-      "seenAt": "2026-11-26T13:54:06+07:00",
-      "status": "skipped"
-    },
-    "smartrecruiters:BoschGroup:744000163800997": {
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000163800997",
-      "title": "[Bosch HcP - Internship] Production Engineering Intern (MFO)",
-      "source": "Bosch",
-      "seenAt": "2026-11-26T13:54:06+07:00",
       "status": "skipped"
     },
     "smartrecruiters:Grab:744000163834890": {
@@ -3483,6 +3455,20 @@
       "title": "Manager, Talent Development",
       "source": "NAB Innovation Centre Vietnam",
       "seenAt": "2026-12-26T11:38:22+07:00",
+      "status": "skipped"
+    },
+    "ashby:airwallex:d1d0116d-7edb-4b15-87bc-4dbd74bc83e0": {
+      "url": "https://jobs.ashbyhq.com/airwallex/d1d0116d-7edb-4b15-87bc-4dbd74bc83e0",
+      "title": "Business Development Manager, SME & Growth",
+      "source": "Airwallex",
+      "seenAt": "2026-12-26T18:23:39+07:00",
+      "status": "skipped"
+    },
+    "smartrecruiters:BoschGroup:744000163808919": {
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000163808919",
+      "title": "[Bosch HcP - Internship] Production Maintenance Intern",
+      "source": "Bosch",
+      "seenAt": "2026-12-26T18:23:39+07:00",
       "status": "skipped"
     }
   }
