@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T18:31:39+07:00",
+  "updatedAt": "2026-12-28T24:54:34+07:00",
   "items": {
     "rss:simonwillison:d3b185d971abc0ea": {
       "url": "https://simonwillison.net/2026/Sep/29/openai-devday-2026-live-blog/",
@@ -29,20 +29,6 @@
       "title": "Senior DevOps Engineer",
       "source": "Grab",
       "seenAt": "2026-10-28T24:44:55+07:00",
-      "status": "skipped"
-    },
-    "workday:nab:JR115602": {
-      "url": "https://nab.wd3.myworkdayjobs.com/en-US/nab_careers/job/Tower-A-The-Hallmark-Building-15-Tran-Bach-Dang-An-Khanh-Ward-Thu-Duc-Ho-Chi-Minh-City-VNM/Senior-HRIS--Contractor-6-Month-_JR115602",
-      "title": "Consultant, People System (HRIS)",
-      "source": "NAB Innovation Centre Vietnam",
-      "seenAt": "2026-11-27T21:33:40+07:00",
-      "status": "skipped"
-    },
-    "linkedin:4495090217": {
-      "url": "https://vn.linkedin.com/jobs/view/senior-fullstack-java-reactjs-developer-at-axon-active-agile-software-development-company-4495090217",
-      "title": "Senior Fullstack (Java/Reactjs) Developer",
-      "source": "Axon Active - Agile Software Development Company",
-      "seenAt": "2026-11-27T21:33:40+07:00",
       "status": "skipped"
     },
     "linkedin:4495050655": {
