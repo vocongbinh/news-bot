@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T11:22:12+07:00",
+  "updatedAt": "2026-12-27T18:31:39+07:00",
   "items": {
     "rss:simonwillison:d3b185d971abc0ea": {
       "url": "https://simonwillison.net/2026/Sep/29/openai-devday-2026-live-blog/",
@@ -29,27 +29,6 @@
       "title": "Senior DevOps Engineer",
       "source": "Grab",
       "seenAt": "2026-10-28T24:44:55+07:00",
-      "status": "skipped"
-    },
-    "smartrecruiters:BoschGroup:744000163957035": {
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000163957035",
-      "title": "[Bosch HcP – Internship] Production Process Engineering Intern",
-      "source": "Bosch",
-      "seenAt": "2026-11-27T13:46:23+07:00",
-      "status": "skipped"
-    },
-    "linkedin:4495567848": {
-      "url": "https://vn.linkedin.com/jobs/view/senior-staff-embedded-ai-architect-at-motorola-solutions-4495567848",
-      "title": "Senior Staff Embedded AI Architect",
-      "source": "Motorola Solutions",
-      "seenAt": "2026-11-27T13:46:23+07:00",
-      "status": "skipped"
-    },
-    "linkedin:4495587063": {
-      "url": "https://vn.linkedin.com/jobs/view/data-scientist-ii-at-motorola-solutions-4495587063",
-      "title": "Data Scientist II",
-      "source": "Motorola Solutions",
-      "seenAt": "2026-11-27T13:46:23+07:00",
       "status": "skipped"
     },
     "workday:nab:JR115602": {
@@ -3462,6 +3441,20 @@
       "title": "Technical Engineering Intern - Memory Design Engineering Internship (19750)",
       "source": "Synopsys Inc",
       "seenAt": "2026-12-27T11:22:12+07:00",
+      "status": "skipped"
+    },
+    "smartrecruiters:BoschGroup:744000163957035": {
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000163957035",
+      "title": "[Bosch HcP – Internship] Production Process Engineering Intern",
+      "source": "Bosch",
+      "seenAt": "2026-12-27T18:31:39+07:00",
+      "status": "skipped"
+    },
+    "linkedin:4481963956": {
+      "url": "https://vn.linkedin.com/jobs/view/sap-mm-wm-lead-at-hitachi-digital-services-4481963956",
+      "title": "SAP MM/WM Lead",
+      "source": "Hitachi Digital Services",
+      "seenAt": "2026-12-27T18:31:39+07:00",
       "status": "skipped"
     }
   }
