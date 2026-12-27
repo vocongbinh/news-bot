@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T24:30:37+07:00",
+  "updatedAt": "2026-12-27T11:22:12+07:00",
   "items": {
     "rss:simonwillison:d3b185d971abc0ea": {
       "url": "https://simonwillison.net/2026/Sep/29/openai-devday-2026-live-blog/",
@@ -3455,6 +3455,13 @@
       "title": "Head of Engineering- Digital",
       "source": "NAB Innovation Centre Vietnam",
       "seenAt": "2026-12-27T24:30:37+07:00",
+      "status": "skipped"
+    },
+    "linkedin:4490752681": {
+      "url": "https://vn.linkedin.com/jobs/view/technical-engineering-intern-memory-design-engineering-internship-19750-at-synopsys-inc-4490752681",
+      "title": "Technical Engineering Intern - Memory Design Engineering Internship (19750)",
+      "source": "Synopsys Inc",
+      "seenAt": "2026-12-27T11:22:12+07:00",
       "status": "skipped"
     }
   }
