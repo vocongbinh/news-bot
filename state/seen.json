@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T24:54:34+07:00",
+  "updatedAt": "2026-12-28T11:50:21+07:00",
   "items": {
     "rss:simonwillison:d3b185d971abc0ea": {
       "url": "https://simonwillison.net/2026/Sep/29/openai-devday-2026-live-blog/",
@@ -29,13 +29,6 @@
       "title": "Senior DevOps Engineer",
       "source": "Grab",
       "seenAt": "2026-10-28T24:44:55+07:00",
-      "status": "skipped"
-    },
-    "linkedin:4495050655": {
-      "url": "https://vn.linkedin.com/jobs/view/ai-driven-full-stack-intern-at-hitachi-digital-services-4495050655",
-      "title": "AI-Driven Full Stack Intern",
-      "source": "Hitachi Digital Services",
-      "seenAt": "2026-11-28T03:54:56+07:00",
       "status": "skipped"
     },
     "linkedin:4479793527": {
@@ -3441,6 +3434,20 @@
       "title": "SAP MM/WM Lead",
       "source": "Hitachi Digital Services",
       "seenAt": "2026-12-27T18:31:39+07:00",
+      "status": "skipped"
+    },
+    "smartrecruiters:Grab:744000169071699": {
+      "url": "https://jobs.smartrecruiters.com/Grab/744000169071699",
+      "title": "Sales Projects Associate, Expansion",
+      "source": "Grab",
+      "seenAt": "2026-12-28T11:50:21+07:00",
+      "status": "skipped"
+    },
+    "linkedin:4505552248": {
+      "url": "https://vn.linkedin.com/jobs/view/erp-tech-lead-principal-architect-level-at-manabie-4505552248",
+      "title": "ERP Tech Lead (Principal/Architect Level)",
+      "source": "Manabie",
+      "seenAt": "2026-12-28T11:50:21+07:00",
       "status": "skipped"
     }
   }
