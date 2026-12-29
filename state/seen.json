@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T20:14:18+07:00",
+  "updatedAt": "2026-12-30T02:46:08+07:00",
   "items": {
     "rss:simonwillison:d3b185d971abc0ea": {
       "url": "https://simonwillison.net/2026/Sep/29/openai-devday-2026-live-blog/",
@@ -29,13 +29,6 @@
       "title": "Senior DevOps Engineer",
       "source": "Grab",
       "seenAt": "2026-10-28T24:44:55+07:00",
-      "status": "skipped"
-    },
-    "linkedin:4479631714": {
-      "url": "https://vn.linkedin.com/jobs/view/technical-leader-hcm-dn-at-hitachi-digital-services-4479631714",
-      "title": "Technical Leader (HCM, DN)",
-      "source": "Hitachi Digital Services",
-      "seenAt": "2026-11-29T20:54:30+07:00",
       "status": "skipped"
     },
     "greenhouse:opswat:4034329005": {
@@ -3518,6 +3511,20 @@
       "title": "Backend Technical Lead",
       "source": "GoTymeX",
       "seenAt": "2026-12-29T20:14:18+07:00",
+      "status": "skipped"
+    },
+    "greenhouse:opswat:4446540005": {
+      "url": "https://www.opswat.com/jobs/4446540005?gh_jid=4446540005",
+      "title": "Associate SE",
+      "source": "OPSWAT",
+      "seenAt": "2026-12-30T02:46:08+07:00",
+      "status": "skipped"
+    },
+    "linkedin:4444268256": {
+      "url": "https://vn.linkedin.com/jobs/view/senior-spotfire-analyst-at-renesas-electronics-4444268256",
+      "title": "Senior Spotfire Analyst",
+      "source": "Renesas Electronics",
+      "seenAt": "2026-12-30T02:46:08+07:00",
       "status": "skipped"
     }
   }
