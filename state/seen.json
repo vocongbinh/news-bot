@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T05:10:41+07:00",
+  "updatedAt": "2026-12-29T12:56:54+07:00",
   "items": {
     "rss:simonwillison:d3b185d971abc0ea": {
       "url": "https://simonwillison.net/2026/Sep/29/openai-devday-2026-live-blog/",
@@ -30,14 +30,6 @@
       "source": "Grab",
       "seenAt": "2026-10-28T24:44:55+07:00",
       "status": "skipped"
-    },
-    "linkedin:4416403759": {
-      "url": "https://vn.linkedin.com/jobs/view/test-developer-at-motorola-solutions-4416403759",
-      "title": "Test Developer",
-      "source": "Motorola Solutions",
-      "seenAt": "2026-11-29T12:40:02+07:00",
-      "digestAt": "2026-11-29T12:40:02+07:00",
-      "status": "sent"
     },
     "linkedin:4479631714": {
       "url": "https://vn.linkedin.com/jobs/view/technical-leader-hcm-dn-at-hitachi-digital-services-4479631714",
@@ -3457,6 +3449,69 @@
       "seenAt": "2026-12-29T05:10:41+07:00",
       "digestAt": "2026-12-29T05:10:41+07:00",
       "status": "sent"
+    },
+    "greenhouse:opswat:4767318005": {
+      "url": "https://www.opswat.com/jobs/4767318005?gh_jid=4767318005",
+      "title": "AI Threat Detection Engineer",
+      "source": "OPSWAT",
+      "seenAt": "2026-12-29T12:56:54+07:00",
+      "status": "skipped"
+    },
+    "greenhouse:opswat:4767323005": {
+      "url": "https://www.opswat.com/jobs/4767323005?gh_jid=4767323005",
+      "title": "Cloud Security Engineering Intern",
+      "source": "OPSWAT",
+      "seenAt": "2026-12-29T12:56:54+07:00",
+      "status": "skipped"
+    },
+    "greenhouse:opswat:4767328005": {
+      "url": "https://www.opswat.com/jobs/4767328005?gh_jid=4767328005",
+      "title": "Exposure Management Engineer",
+      "source": "OPSWAT",
+      "seenAt": "2026-12-29T12:56:54+07:00",
+      "status": "skipped"
+    },
+    "greenhouse:opswat:4767327005": {
+      "url": "https://www.opswat.com/jobs/4767327005?gh_jid=4767327005",
+      "title": "Information Security Awareness Intern",
+      "source": "OPSWAT",
+      "seenAt": "2026-12-29T12:56:54+07:00",
+      "status": "skipped"
+    },
+    "greenhouse:opswat:4767326005": {
+      "url": "https://www.opswat.com/jobs/4767326005?gh_jid=4767326005",
+      "title": "Security Operations Intern",
+      "source": "OPSWAT",
+      "seenAt": "2026-12-29T12:56:54+07:00",
+      "status": "skipped"
+    },
+    "smartrecruiters:BoschGroup:744000169186829": {
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169186829",
+      "title": "[EPM] AI Engineer",
+      "source": "Bosch",
+      "seenAt": "2026-12-29T12:56:54+07:00",
+      "status": "skipped"
+    },
+    "smartrecruiters:BoschGroup:744000169186649": {
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169186649",
+      "title": "[EPM] Automotive SiL/HiL Embedded C++ Engineer - IJR",
+      "source": "Bosch",
+      "seenAt": "2026-12-29T12:56:54+07:00",
+      "status": "skipped"
+    },
+    "smartrecruiters:BoschGroup:744000169185739": {
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169185739",
+      "title": "[Bosch HcP – Internship] Logistics Intern",
+      "source": "Bosch",
+      "seenAt": "2026-12-29T12:56:54+07:00",
+      "status": "skipped"
+    },
+    "smartrecruiters:BoschGroup:744000169185699": {
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169185699",
+      "title": "[QMM] Admin Intern (Power BI)",
+      "source": "Bosch",
+      "seenAt": "2026-12-29T12:56:54+07:00",
+      "status": "skipped"
     }
   }
 }
