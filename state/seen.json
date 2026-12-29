@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T12:56:54+07:00",
+  "updatedAt": "2026-12-29T20:14:18+07:00",
   "items": {
     "rss:simonwillison:d3b185d971abc0ea": {
       "url": "https://simonwillison.net/2026/Sep/29/openai-devday-2026-live-blog/",
@@ -3511,6 +3511,13 @@
       "title": "[QMM] Admin Intern (Power BI)",
       "source": "Bosch",
       "seenAt": "2026-12-29T12:56:54+07:00",
+      "status": "skipped"
+    },
+    "linkedin:4507019254": {
+      "url": "https://vn.linkedin.com/jobs/view/backend-technical-lead-at-gotymex-4507019254",
+      "title": "Backend Technical Lead",
+      "source": "GoTymeX",
+      "seenAt": "2026-12-29T20:14:18+07:00",
       "status": "skipped"
     }
   }
