@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T11:58:13+07:00",
+  "updatedAt": "2026-12-30T19:28:12+07:00",
   "items": {
     "rss:simonwillison:d3b185d971abc0ea": {
       "url": "https://simonwillison.net/2026/Sep/29/openai-devday-2026-live-blog/",
@@ -30,56 +30,6 @@
       "source": "Grab",
       "seenAt": "2026-10-28T24:44:55+07:00",
       "status": "skipped"
-    },
-    "greenhouse:axon:8010024003": {
-      "url": "https://job-boards.greenhouse.io/axon/jobs/8010024003",
-      "title": "Mission Engineer II - Grand Rapids",
-      "source": "Axon",
-      "seenAt": "2026-11-30T13:13:36+07:00",
-      "status": "skipped"
-    },
-    "smartrecruiters:BoschGroup:744000164221609": {
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164221609",
-      "title": "Expert for High-Performance SoC BSP Integration (with Joining Bonus)",
-      "source": "Bosch",
-      "seenAt": "2026-11-30T13:13:36+07:00",
-      "status": "skipped"
-    },
-    "smartrecruiters:BoschGroup:744000164221459": {
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164221459",
-      "title": "Senior IP Design Verification Engineer (5-10 YoE)  (with Joining Bonus)",
-      "source": "Bosch",
-      "seenAt": "2026-11-30T13:13:36+07:00",
-      "status": "skipped"
-    },
-    "smartrecruiters:BoschGroup:744000164216969": {
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164216969",
-      "title": "[FCM] Admin Intern",
-      "source": "Bosch",
-      "seenAt": "2026-11-30T13:13:36+07:00",
-      "status": "skipped"
-    },
-    "smartrecruiters:BoschGroup:744000164216129": {
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164216129",
-      "title": "[SO] Requirement Management Support (proficient Japanese + English required)",
-      "source": "Bosch",
-      "seenAt": "2026-11-30T13:13:36+07:00",
-      "status": "skipped"
-    },
-    "linkedin:4494513045": {
-      "url": "https://vn.linkedin.com/jobs/view/principal-java-kotlin-engineer-spring-boot-banking-domain-at-money-forward-vietnam-co-ltd-4494513045",
-      "title": "Principal Java/Kotlin Engineer (Spring Boot, Banking domain)",
-      "source": "Money Forward Vietnam Co., Ltd",
-      "seenAt": "2026-11-30T13:13:36+07:00",
-      "status": "skipped"
-    },
-    "linkedin:4495685023": {
-      "url": "https://vn.linkedin.com/jobs/view/ai-engineer-sign-on-bonus-50m-vnd-at-axon-active-agile-software-development-company-4495685023",
-      "title": "AI Engineer (Sign-on Bonus 50M VND)",
-      "source": "Axon Active - Agile Software Development Company",
-      "seenAt": "2026-11-30T13:13:46+07:00",
-      "digestAt": "2026-11-30T13:13:46+07:00",
-      "status": "sent"
     },
     "greenhouse:axon:8219388003": {
       "url": "https://job-boards.greenhouse.io/axon/jobs/8219388003",
@@ -3525,6 +3475,48 @@
       "seenAt": "2026-12-30T11:58:13+07:00",
       "digestAt": "2026-12-30T11:58:13+07:00",
       "status": "sent"
+    },
+    "greenhouse:axon:8010024003": {
+      "url": "https://job-boards.greenhouse.io/axon/jobs/8010024003",
+      "title": "Mission Engineer II - Grand Rapids",
+      "source": "Axon",
+      "seenAt": "2026-12-30T19:28:12+07:00",
+      "status": "skipped"
+    },
+    "greenhouse:opswat:4767561005": {
+      "url": "https://www.opswat.com/jobs/4767561005?gh_jid=4767561005",
+      "title": "Senior IT System Engineer",
+      "source": "OPSWAT",
+      "seenAt": "2026-12-30T19:28:12+07:00",
+      "status": "skipped"
+    },
+    "smartrecruiters:BoschGroup:744000169365979": {
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169365979",
+      "title": "[SX/BSV-VN] SAP PP Senior Consultant",
+      "source": "Bosch",
+      "seenAt": "2026-12-30T19:28:12+07:00",
+      "status": "skipped"
+    },
+    "smartrecruiters:BoschGroup:744000169357939": {
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169357939",
+      "title": "[SX/EIT-MM] Data & AI / AI Agent Engineer Intern",
+      "source": "Bosch",
+      "seenAt": "2026-12-30T19:28:12+07:00",
+      "status": "skipped"
+    },
+    "smartrecruiters:BoschGroup:744000168830326": {
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168830326",
+      "title": "[SO] Requirement Management Support (proficient Japanese + English required)",
+      "source": "Bosch",
+      "seenAt": "2026-12-30T19:28:12+07:00",
+      "status": "skipped"
+    },
+    "linkedin:4506292577": {
+      "url": "https://vn.linkedin.com/jobs/view/ai-driven-full-stack-intern-at-hitachi-digital-services-4506292577",
+      "title": "AI-Driven Full Stack Intern",
+      "source": "Hitachi Digital Services",
+      "seenAt": "2026-12-30T19:28:12+07:00",
+      "status": "skipped"
     }
   }
 }
