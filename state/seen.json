@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T02:46:08+07:00",
+  "updatedAt": "2026-12-30T11:58:13+07:00",
   "items": {
     "rss:simonwillison:d3b185d971abc0ea": {
       "url": "https://simonwillison.net/2026/Sep/29/openai-devday-2026-live-blog/",
@@ -30,29 +30,6 @@
       "source": "Grab",
       "seenAt": "2026-10-28T24:44:55+07:00",
       "status": "skipped"
-    },
-    "greenhouse:opswat:4034329005": {
-      "url": "https://www.opswat.com/jobs/4034329005?gh_jid=4034329005",
-      "title": "Junior Site Reliability Engineer",
-      "source": "OPSWAT",
-      "seenAt": "2026-11-30T03:10:55+07:00",
-      "status": "skipped"
-    },
-    "greenhouse:opswat:4533753005": {
-      "url": "https://www.opswat.com/jobs/4533753005?gh_jid=4533753005",
-      "title": "AI-Native Software Engineer (Back-end, Go)",
-      "source": "OPSWAT",
-      "seenAt": "2026-11-30T03:10:58+07:00",
-      "digestAt": "2026-11-30T03:10:58+07:00",
-      "status": "sent"
-    },
-    "linkedin:4480888305": {
-      "url": "https://vn.linkedin.com/jobs/view/backend-software-engineer-at-motorola-solutions-4480888305",
-      "title": "Backend Software Engineer",
-      "source": "Motorola Solutions",
-      "seenAt": "2026-11-30T03:10:58+07:00",
-      "digestAt": "2026-11-30T03:10:58+07:00",
-      "status": "sent"
     },
     "greenhouse:axon:8010024003": {
       "url": "https://job-boards.greenhouse.io/axon/jobs/8010024003",
@@ -3526,6 +3503,28 @@
       "source": "Renesas Electronics",
       "seenAt": "2026-12-30T02:46:08+07:00",
       "status": "skipped"
+    },
+    "smartrecruiters:Grab:744000169352419": {
+      "url": "https://jobs.smartrecruiters.com/Grab/744000169352419",
+      "title": "Associate, Sales Projects - Expansion",
+      "source": "Grab",
+      "seenAt": "2026-12-30T11:58:11+07:00",
+      "status": "skipped"
+    },
+    "greenhouse:opswat:4034329005": {
+      "url": "https://www.opswat.com/jobs/4034329005?gh_jid=4034329005",
+      "title": "Junior Site Reliability Engineer",
+      "source": "OPSWAT",
+      "seenAt": "2026-12-30T11:58:11+07:00",
+      "status": "skipped"
+    },
+    "greenhouse:opswat:4533753005": {
+      "url": "https://www.opswat.com/jobs/4533753005?gh_jid=4533753005",
+      "title": "AI-Native Software Engineer (Back-end, Go)",
+      "source": "OPSWAT",
+      "seenAt": "2026-12-30T11:58:13+07:00",
+      "digestAt": "2026-12-30T11:58:13+07:00",
+      "status": "sent"
     }
   }
 }
