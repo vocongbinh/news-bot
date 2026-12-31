@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T12:01:34+07:00",
+  "updatedAt": "2026-12-31T19:50:01+07:00",
   "items": {
     "rss:simonwillison:d3b185d971abc0ea": {
       "url": "https://simonwillison.net/2026/Sep/29/openai-devday-2026-live-blog/",
@@ -3530,6 +3530,13 @@
       "title": "Senior Software Engineer - MD Drive",
       "source": "OPSWAT",
       "seenAt": "2026-12-31T12:01:34+07:00",
+      "status": "skipped"
+    },
+    "smartrecruiters:BoschGroup:744000169494829": {
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169494829",
+      "title": "[CTG] Logistics Intern",
+      "source": "Bosch",
+      "seenAt": "2026-12-31T19:50:01+07:00",
       "status": "skipped"
     }
   }
