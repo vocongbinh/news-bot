@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T02:14:37+07:00",
+  "updatedAt": "2026-12-31T12:01:34+07:00",
   "items": {
     "rss:simonwillison:d3b185d971abc0ea": {
       "url": "https://simonwillison.net/2026/Sep/29/openai-devday-2026-live-blog/",
@@ -29,20 +29,6 @@
       "title": "Senior DevOps Engineer",
       "source": "Grab",
       "seenAt": "2026-10-28T24:44:55+07:00",
-      "status": "skipped"
-    },
-    "smartrecruiters:BoschGroup:744000164439706": {
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164439706",
-      "title": "Digital Customer Service Center Specialist, Mobility Aftermarket Division (Japanese Speaking)",
-      "source": "Bosch",
-      "seenAt": "2026-12-01T08:31:07+07:00",
-      "status": "skipped"
-    },
-    "linkedin:4495926894": {
-      "url": "https://vn.linkedin.com/jobs/view/ai-security-engineer-at-trusting-social-career-page-4495926894",
-      "title": "AI Security Engineer",
-      "source": "Trusting Social Career Page",
-      "seenAt": "2026-12-01T08:31:07+07:00",
       "status": "skipped"
     },
     "ashby:airwallex:1836997b-490c-4d0d-9fe8-3818bacc9175": {
@@ -3523,6 +3509,27 @@
       "title": "[SO] Supply Chain Intern (Japanese + English)",
       "source": "Bosch",
       "seenAt": "2026-12-31T02:14:37+07:00",
+      "status": "skipped"
+    },
+    "smartrecruiters:BoschGroup:744000169490059": {
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169490059",
+      "title": "[COR] Social Media Intern (Adobe Premiere Pro/After Effects/DaVinci Resolve)",
+      "source": "Bosch",
+      "seenAt": "2026-12-31T12:01:34+07:00",
+      "status": "skipped"
+    },
+    "smartrecruiters:BoschGroup:744000169482449": {
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169482449",
+      "title": "[SX/EIT-MM] Senior Embedded Technical Specialist / Expert (8+ Years of Experience)",
+      "source": "Bosch",
+      "seenAt": "2026-12-31T12:01:34+07:00",
+      "status": "skipped"
+    },
+    "linkedin:4499891912": {
+      "url": "https://vn.linkedin.com/jobs/view/senior-software-engineer-md-drive-at-opswat-4499891912",
+      "title": "Senior Software Engineer - MD Drive",
+      "source": "OPSWAT",
+      "seenAt": "2026-12-31T12:01:34+07:00",
       "status": "skipped"
     }
   }
