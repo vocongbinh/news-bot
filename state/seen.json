@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T11:53:13+07:00",
+  "updatedAt": "2027-01-02T18:53:02+07:00",
   "items": {
     "rss:simonwillison:d3b185d971abc0ea": {
       "url": "https://simonwillison.net/2026/Sep/29/openai-devday-2026-live-blog/",
@@ -3402,6 +3402,13 @@
       "seenAt": "2027-01-02T11:53:13+07:00",
       "digestAt": "2027-01-02T11:53:13+07:00",
       "status": "sent"
+    },
+    "linkedin:4440316015": {
+      "url": "https://vn.linkedin.com/jobs/view/system-development-engineer-at-motorola-solutions-4440316015",
+      "title": "System Development Engineer",
+      "source": "Motorola Solutions",
+      "seenAt": "2027-01-02T18:53:02+07:00",
+      "status": "skipped"
     }
   }
 }
